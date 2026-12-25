@@ -20,7 +20,7 @@
     "tech_score": 86,
     "deal_score": 95.9,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:45.552971"
+    "last_verified": "2026-12-25T22:30:15.103606"
   },
   {
     "id": "kijiji-1740607856",
@@ -43,7 +43,7 @@
     "tech_score": 86,
     "deal_score": 95.9,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:45.552977"
+    "last_verified": "2026-12-25T22:30:15.103614"
   },
   {
     "id": "kijiji-1747684219",
@@ -66,7 +66,7 @@
     "tech_score": 86,
     "deal_score": 95.9,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:45.552983"
+    "last_verified": "2026-12-25T22:30:15.103620"
   },
   {
     "id": "kijiji-1747102452",
@@ -89,7 +89,7 @@
     "tech_score": 86,
     "deal_score": 95.9,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:45.553051"
+    "last_verified": "2026-12-25T22:30:15.103682"
   },
   {
     "id": "kijiji-1747058611",
@@ -112,7 +112,7 @@
     "tech_score": 86,
     "deal_score": 95.9,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:45.553066"
+    "last_verified": "2026-12-25T22:30:15.103687"
   },
   {
     "id": "kijiji-1747834456",
@@ -135,7 +135,7 @@
     "tech_score": 85,
     "deal_score": 95.2,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:42.802617"
+    "last_verified": "2026-12-25T22:30:11.589511"
   },
   {
     "id": "kijiji-1747872512",
@@ -158,7 +158,7 @@
     "tech_score": 85,
     "deal_score": 95.2,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:42.802649"
+    "last_verified": "2026-12-25T22:30:11.589539"
   },
   {
     "id": "kijiji-1746705359",
@@ -181,7 +181,7 @@
     "tech_score": 85,
     "deal_score": 95.2,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:42.802675"
+    "last_verified": "2026-12-25T22:30:11.589568"
   },
   {
     "id": "kijiji-1744220088",
@@ -204,7 +204,7 @@
     "tech_score": 85,
     "deal_score": 95.2,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:42.802684"
+    "last_verified": "2026-12-25T22:30:11.589574"
   },
   {
     "id": "kijiji-1745912308",
@@ -227,7 +227,7 @@
     "tech_score": 85,
     "deal_score": 95.2,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:42.802690"
+    "last_verified": "2026-12-25T22:30:11.589579"
   },
   {
     "id": "1744635525",
@@ -250,7 +250,7 @@
     "tech_score": 85,
     "deal_score": 95.2,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:42.802695"
+    "last_verified": "2026-12-25T22:30:11.589584"
   },
   {
     "id": "kijiji-1747760592",
@@ -273,7 +273,7 @@
     "tech_score": 83,
     "deal_score": 94.9,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:32.324276"
+    "last_verified": "2026-12-25T22:30:00.314158"
   },
   {
     "id": "kijiji-1747129607",
@@ -296,7 +296,7 @@
     "tech_score": 83,
     "deal_score": 94.9,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:32.324355"
+    "last_verified": "2026-12-25T22:30:00.314255"
   },
   {
     "id": "kijiji-1746136631",
@@ -319,7 +319,7 @@
     "tech_score": 86,
     "deal_score": 94.9,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:45.552993"
+    "last_verified": "2026-12-25T22:30:15.103630"
   },
   {
     "id": "kijiji-1747798314",
@@ -342,7 +342,7 @@
     "tech_score": 86,
     "deal_score": 94.8,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:25.173100"
+    "last_verified": "2026-12-25T22:29:51.830777"
   },
   {
     "id": "kijiji-1747405117",
@@ -365,7 +365,7 @@
     "tech_score": 86,
     "deal_score": 94.8,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:25.173176"
+    "last_verified": "2026-12-25T22:29:51.830853"
   },
   {
     "id": "kijiji-1747694792",
@@ -388,7 +388,30 @@
     "tech_score": 81,
     "deal_score": 94.5,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:22.081127"
+    "last_verified": "2026-12-25T22:29:49.020967"
+  },
+  {
+    "id": "kijiji-1747253001",
+    "title": "Toyota Corolla LE",
+    "year": 2021,
+    "price": 12500.0,
+    "km": 62000,
+    "location": "Gatineau / Ottawa",
+    "source": "Kijiji Direct Ad",
+    "url": "https://www.kijiji.ca/v-cars-trucks/ville-de-montreal/toyota-corolla-le/1747253001",
+    "model_id": "toyota-corolla",
+    "make": "Toyota",
+    "model": "Corolla",
+    "fair_market_value": 20900.0,
+    "discount_cad": 8400.0,
+    "discount_pct": 40.2,
+    "est_monthly_tco_qc": 315.92,
+    "monthly_delta_vs_current": 330.08,
+    "reliability_score": 95,
+    "tech_score": 81,
+    "deal_score": 94.5,
+    "status": "AVAILABLE",
+    "last_verified": "2026-12-25T22:29:49.021041"
   },
   {
     "id": "kijiji-1747188069",
@@ -411,7 +434,7 @@
     "tech_score": 83,
     "deal_score": 94.0,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:36.967396"
+    "last_verified": "2026-12-25T22:30:06.349674"
   },
   {
     "id": "1746371867",
@@ -434,7 +457,30 @@
     "tech_score": 96,
     "deal_score": 94.0,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:48.134758"
+    "last_verified": "2026-12-25T22:30:18.157772"
+  },
+  {
+    "id": "kijiji-1747899893",
+    "title": "Honda civic 2017 ",
+    "year": 2021,
+    "price": 14500.0,
+    "km": 62000,
+    "location": "Gatineau / Ottawa",
+    "source": "Kijiji Direct Ad",
+    "url": "https://www.kijiji.ca/v-cars-trucks/ville-de-montreal/honda-civic-2017/1747899893",
+    "model_id": "honda-civic",
+    "make": "Honda",
+    "model": "Civic",
+    "fair_market_value": 22400.0,
+    "discount_cad": 7900.0,
+    "discount_pct": 35.3,
+    "est_monthly_tco_qc": 346.45,
+    "monthly_delta_vs_current": 299.55,
+    "reliability_score": 89,
+    "tech_score": 85,
+    "deal_score": 93.7,
+    "status": "AVAILABLE",
+    "last_verified": "2026-12-25T22:29:57.369847"
   },
   {
     "id": "kijiji-1747185583",
@@ -457,7 +503,7 @@
     "tech_score": 85,
     "deal_score": 93.7,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:29.965585"
+    "last_verified": "2026-12-25T22:29:57.369862"
   },
   {
     "id": "kijiji-1747597097",
@@ -480,7 +526,7 @@
     "tech_score": 85,
     "deal_score": 93.7,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:29.965711"
+    "last_verified": "2026-12-25T22:29:57.369987"
   },
   {
     "id": "kijiji-1747195102",
@@ -503,7 +549,7 @@
     "tech_score": 85,
     "deal_score": 93.7,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:29.965730"
+    "last_verified": "2026-12-25T22:29:57.370007"
   },
   {
     "id": "kijiji-1747475762",
@@ -526,7 +572,7 @@
     "tech_score": 85,
     "deal_score": 93.7,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:29.965750"
+    "last_verified": "2026-12-25T22:29:57.370026"
   },
   {
     "id": "kijiji-1747091308",
@@ -549,7 +595,7 @@
     "tech_score": 83,
     "deal_score": 91.4,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:32.324456"
+    "last_verified": "2026-12-25T22:30:00.314355"
   },
   {
     "id": "kijiji-1746137140",
@@ -572,7 +618,7 @@
     "tech_score": 85,
     "deal_score": 91.0,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:29.965760"
+    "last_verified": "2026-12-25T22:29:57.370035"
   },
   {
     "id": "1747568340",
@@ -595,7 +641,7 @@
     "tech_score": 90,
     "deal_score": 91.0,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:40.769875"
+    "last_verified": "2026-12-25T22:30:08.706697"
   },
   {
     "id": "kijiji-1745912377",
@@ -618,7 +664,7 @@
     "tech_score": 86,
     "deal_score": 88.6,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:45.553013"
+    "last_verified": "2026-12-25T22:30:15.103645"
   },
   {
     "id": "kijiji-1745560879",
@@ -641,30 +687,7 @@
     "tech_score": 86,
     "deal_score": 88.6,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:45.553056"
-  },
-  {
-    "id": "kijiji-1745385040",
-    "title": "2021 Toyota RAV4 LE",
-    "year": 2021,
-    "price": 25990.0,
-    "km": 62000,
-    "location": "Gatineau / Ottawa",
-    "source": "Kijiji Direct Ad",
-    "url": "https://www.kijiji.ca/v-cars-trucks/ottawa/2021-toyota-rav4-le/1745385040",
-    "model_id": "toyota-rav4-hybrid",
-    "make": "Toyota",
-    "model": "RAV4",
-    "fair_market_value": 31200.0,
-    "discount_cad": 5210.0,
-    "discount_pct": 16.7,
-    "est_monthly_tco_qc": 414.15,
-    "monthly_delta_vs_current": 231.85,
-    "reliability_score": 94,
-    "tech_score": 86,
-    "deal_score": 88.6,
-    "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:45.553061"
+    "last_verified": "2026-12-25T22:30:15.103692"
   },
   {
     "id": "kijiji-1746228478",
@@ -687,7 +710,7 @@
     "tech_score": 85,
     "deal_score": 88.3,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:42.802642"
+    "last_verified": "2026-12-25T22:30:11.589533"
   },
   {
     "id": "1747788267",
@@ -710,7 +733,7 @@
     "tech_score": 83,
     "deal_score": 85.6,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:36.967427"
+    "last_verified": "2026-12-25T22:30:06.349691"
   },
   {
     "id": "kijiji-1745211048",
@@ -733,7 +756,7 @@
     "tech_score": 86,
     "deal_score": 83.2,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:45.552960"
+    "last_verified": "2026-12-25T22:30:15.103595"
   },
   {
     "id": "kijiji-1745868395",
@@ -756,7 +779,7 @@
     "tech_score": 86,
     "deal_score": 83.2,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:45.553042"
+    "last_verified": "2026-12-25T22:30:15.103673"
   },
   {
     "id": "kijiji-1745473887",
@@ -779,7 +802,7 @@
     "tech_score": 86,
     "deal_score": 83.2,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:45.553046"
+    "last_verified": "2026-12-25T22:30:15.103677"
   },
   {
     "id": "kijiji-1745384799",
@@ -802,7 +825,7 @@
     "tech_score": 86,
     "deal_score": 83.2,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:45.553071"
+    "last_verified": "2026-12-25T22:30:15.103697"
   },
   {
     "id": "kijiji-1745912375",
@@ -825,7 +848,7 @@
     "tech_score": 90,
     "deal_score": 83.0,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:40.769861"
+    "last_verified": "2026-12-25T22:30:08.706692"
   },
   {
     "id": "kijiji-1743497165",
@@ -848,7 +871,7 @@
     "tech_score": 85,
     "deal_score": 82.2,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:29.965735"
+    "last_verified": "2026-12-25T22:29:57.370012"
   },
   {
     "id": "kijiji-1746620232",
@@ -871,7 +894,7 @@
     "tech_score": 86,
     "deal_score": 81.2,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:25.173198"
+    "last_verified": "2026-12-25T22:29:51.830874"
   },
   {
     "id": "kijiji-1746428604",
@@ -894,7 +917,7 @@
     "tech_score": 86,
     "deal_score": 81.0,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:25.173166"
+    "last_verified": "2026-12-25T22:29:51.830842"
   },
   {
     "id": "kijiji-1746773469",
@@ -917,7 +940,7 @@
     "tech_score": 86,
     "deal_score": 80.3,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:45.553032"
+    "last_verified": "2026-12-25T22:30:15.103662"
   },
   {
     "id": "kijiji-1747185075",
@@ -940,7 +963,7 @@
     "tech_score": 86,
     "deal_score": 79.5,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:45.552900"
+    "last_verified": "2026-12-25T22:30:15.103551"
   },
   {
     "id": "kijiji-1747445795",
@@ -963,7 +986,7 @@
     "tech_score": 86,
     "deal_score": 79.5,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:45.552988"
+    "last_verified": "2026-12-25T22:30:15.103625"
   },
   {
     "id": "kijiji-1747102427",
@@ -986,7 +1009,30 @@
     "tech_score": 86,
     "deal_score": 79.5,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:45.553024"
+    "last_verified": "2026-12-25T22:30:15.103650"
+  },
+  {
+    "id": "kijiji-1747359022",
+    "title": "2017 Toyota Corolla LE",
+    "year": 2021,
+    "price": 17990.0,
+    "km": 62000,
+    "location": "Gatineau / Ottawa",
+    "source": "Kijiji Direct Ad",
+    "url": "https://www.kijiji.ca/v-cars-trucks/ottawa/2017-toyota-corolla-le/1747359022",
+    "model_id": "toyota-corolla",
+    "make": "Toyota",
+    "model": "Corolla",
+    "fair_market_value": 20900.0,
+    "discount_cad": 2910.0,
+    "discount_pct": 13.9,
+    "est_monthly_tco_qc": 407.42,
+    "monthly_delta_vs_current": 238.58,
+    "reliability_score": 95,
+    "tech_score": 81,
+    "deal_score": 79.3,
+    "status": "AVAILABLE",
+    "last_verified": "2026-12-25T22:29:49.021051"
   },
   {
     "id": "kijiji-1744210304",
@@ -1009,7 +1055,7 @@
     "tech_score": 83,
     "deal_score": 77.3,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:32.324395"
+    "last_verified": "2026-12-25T22:30:00.314303"
   },
   {
     "id": "kijiji-1743955175",
@@ -1032,7 +1078,7 @@
     "tech_score": 86,
     "deal_score": 76.6,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:45.552949"
+    "last_verified": "2026-12-25T22:30:15.103580"
   },
   {
     "id": "kijiji-1747405205",
@@ -1055,7 +1101,7 @@
     "tech_score": 86,
     "deal_score": 76.6,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:45.552999"
+    "last_verified": "2026-12-25T22:30:15.103636"
   },
   {
     "id": "kijiji-1747016150",
@@ -1078,7 +1124,7 @@
     "tech_score": 86,
     "deal_score": 76.6,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:45.553037"
+    "last_verified": "2026-12-25T22:30:15.103667"
   },
   {
     "id": "kijiji-1747037511",
@@ -1101,7 +1147,7 @@
     "tech_score": 83,
     "deal_score": 76.4,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:36.967310"
+    "last_verified": "2026-12-25T22:30:06.349588"
   },
   {
     "id": "kijiji-1745943973",
@@ -1124,30 +1170,7 @@
     "tech_score": 86,
     "deal_score": 76.3,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:45.553019"
-  },
-  {
-    "id": "kijiji-1743955159",
-    "title": "2021 Toyota Corolla SE",
-    "year": 2021,
-    "price": 18290.0,
-    "km": 62000,
-    "location": "Gatineau / Ottawa",
-    "source": "Kijiji Direct Ad",
-    "url": "https://www.kijiji.ca/v-cars-trucks/ottawa/2021-toyota-corolla-se/1743955159",
-    "model_id": "toyota-corolla",
-    "make": "Toyota",
-    "model": "Corolla",
-    "fair_market_value": 20900.0,
-    "discount_cad": 2610.0,
-    "discount_pct": 12.5,
-    "est_monthly_tco_qc": 412.42,
-    "monthly_delta_vs_current": 233.58,
-    "reliability_score": 95,
-    "tech_score": 81,
-    "deal_score": 75.3,
-    "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:22.081032"
+    "last_verified": "2026-12-25T22:30:15.103655"
   },
   {
     "id": "kijiji-1747760670",
@@ -1170,7 +1193,7 @@
     "tech_score": 86,
     "deal_score": 74.0,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:45.552943"
+    "last_verified": "2026-12-25T22:30:15.103575"
   },
   {
     "id": "kijiji-1745912366",
@@ -1193,7 +1216,7 @@
     "tech_score": 86,
     "deal_score": 74.0,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:45.553003"
+    "last_verified": "2026-12-25T22:30:15.103640"
   },
   {
     "id": "kijiji-1747558559",
@@ -1216,7 +1239,7 @@
     "tech_score": 83,
     "deal_score": 73.9,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:32.324450"
+    "last_verified": "2026-12-25T22:30:00.314349"
   },
   {
     "id": "kijiji-1744117721",
@@ -1239,7 +1262,7 @@
     "tech_score": 83,
     "deal_score": 72.2,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:32.324415"
+    "last_verified": "2026-12-25T22:30:00.314313"
   },
   {
     "id": "kijiji-1746315642",
@@ -1262,7 +1285,7 @@
     "tech_score": 81,
     "deal_score": 71.3,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:22.081156"
+    "last_verified": "2026-12-25T22:29:49.020991"
   },
   {
     "id": "kijiji-1747448950",
@@ -1285,7 +1308,7 @@
     "tech_score": 86,
     "deal_score": 71.2,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:45.552935"
+    "last_verified": "2026-12-25T22:30:15.103567"
   },
   {
     "id": "kijiji-1745255279",
@@ -1308,7 +1331,7 @@
     "tech_score": 86,
     "deal_score": 70.3,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:45.552954"
+    "last_verified": "2026-12-25T22:30:15.103586"
   },
   {
     "id": "kijiji-1747608333",
@@ -1331,7 +1354,7 @@
     "tech_score": 86,
     "deal_score": 70.3,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:45.552965"
+    "last_verified": "2026-12-25T22:30:15.103600"
   },
   {
     "id": "kijiji-1747834367",
@@ -1354,7 +1377,7 @@
     "tech_score": 85,
     "deal_score": 69.6,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:29.965608"
+    "last_verified": "2026-12-25T22:29:57.369882"
   },
   {
     "id": "kijiji-1747350196",
@@ -1377,7 +1400,7 @@
     "tech_score": 85,
     "deal_score": 69.3,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:29.965745"
+    "last_verified": "2026-12-25T22:29:57.370021"
   },
   {
     "id": "kijiji-1747350199",
@@ -1400,7 +1423,7 @@
     "tech_score": 86,
     "deal_score": 68.1,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:25.173203"
+    "last_verified": "2026-12-25T22:29:51.830879"
   },
   {
     "id": "kijiji-1747637357",
@@ -1423,7 +1446,7 @@
     "tech_score": 85,
     "deal_score": 66.3,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:42.802669"
+    "last_verified": "2026-12-25T22:30:11.589562"
   },
   {
     "id": "kijiji-1745080397",
@@ -1446,7 +1469,30 @@
     "tech_score": 85,
     "deal_score": 65.6,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:29.965690"
+    "last_verified": "2026-12-25T22:29:57.369972"
+  },
+  {
+    "id": "kijiji-1745912373",
+    "title": "2021 Toyota Corolla",
+    "year": 2021,
+    "price": 18990.0,
+    "km": 62000,
+    "location": "Gatineau / Ottawa",
+    "source": "Kijiji Direct Ad",
+    "url": "https://www.kijiji.ca/v-cars-trucks/ottawa/2021-toyota-corolla/1745912373",
+    "model_id": "toyota-corolla",
+    "make": "Toyota",
+    "model": "Corolla",
+    "fair_market_value": 20900.0,
+    "discount_cad": 1910.0,
+    "discount_pct": 9.1,
+    "est_monthly_tco_qc": 424.08,
+    "monthly_delta_vs_current": 221.92,
+    "reliability_score": 95,
+    "tech_score": 81,
+    "deal_score": 65.5,
+    "status": "AVAILABLE",
+    "last_verified": "2026-12-25T22:29:49.021110"
   },
   {
     "id": "kijiji-1745645873",
@@ -1469,30 +1515,7 @@
     "tech_score": 83,
     "deal_score": 65.3,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:32.324381"
-  },
-  {
-    "id": "kijiji-1747791792",
-    "title": "2022 Toyota Corolla L / Un seul propri\u00e9taire / Jamais accidente ",
-    "year": 2022,
-    "price": 19037.0,
-    "km": 62000,
-    "location": "Gatineau / Ottawa",
-    "source": "Kijiji Direct Ad",
-    "url": "https://www.kijiji.ca/v-cars-trucks/longueuil-rive-sud/2022-toyota-corolla-l-un-seul-proprietaire-jamais-accidente/1747791792",
-    "model_id": "toyota-corolla",
-    "make": "Toyota",
-    "model": "Corolla",
-    "fair_market_value": 20900.0,
-    "discount_cad": 1863.0,
-    "discount_pct": 8.9,
-    "est_monthly_tco_qc": 424.87,
-    "monthly_delta_vs_current": 221.13,
-    "reliability_score": 95,
-    "tech_score": 81,
-    "deal_score": 65.0,
-    "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:22.081095"
+    "last_verified": "2026-12-25T22:30:00.314282"
   },
   {
     "id": "kijiji-1746405000",
@@ -1515,7 +1538,7 @@
     "tech_score": 85,
     "deal_score": 61.9,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:29.965675"
+    "last_verified": "2026-12-25T22:29:57.369951"
   },
   {
     "id": "kijiji-1746404920",
@@ -1538,7 +1561,7 @@
     "tech_score": 85,
     "deal_score": 61.9,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:29.965695"
+    "last_verified": "2026-12-25T22:29:57.369968"
   },
   {
     "id": "kijiji-1747670017",
@@ -1561,7 +1584,30 @@
     "tech_score": 83,
     "deal_score": 61.9,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:36.967317"
+    "last_verified": "2026-12-25T22:30:06.349597"
+  },
+  {
+    "id": "kijiji-1746665527",
+    "title": "2019 Toyota Corolla LE",
+    "year": 2019,
+    "price": 19290.0,
+    "km": 62000,
+    "location": "Gatineau / Ottawa",
+    "source": "Kijiji Direct Ad",
+    "url": "https://www.kijiji.ca/v-cars-trucks/ottawa/2019-toyota-corolla-le/1746665527",
+    "model_id": "toyota-corolla",
+    "make": "Toyota",
+    "model": "Corolla",
+    "fair_market_value": 20900.0,
+    "discount_cad": 1610.0,
+    "discount_pct": 7.7,
+    "est_monthly_tco_qc": 429.08,
+    "monthly_delta_vs_current": 216.92,
+    "reliability_score": 95,
+    "tech_score": 81,
+    "deal_score": 61.5,
+    "status": "AVAILABLE",
+    "last_verified": "2026-12-25T22:29:49.020906"
   },
   {
     "id": "kijiji-1724405635",
@@ -1584,7 +1630,7 @@
     "tech_score": 90,
     "deal_score": 59.8,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:40.769870"
+    "last_verified": "2026-12-25T22:30:08.706669"
   },
   {
     "id": "kijiji-1747405140",
@@ -1607,7 +1653,7 @@
     "tech_score": 85,
     "deal_score": 59.7,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:42.802655"
+    "last_verified": "2026-12-25T22:30:11.589545"
   },
   {
     "id": "kijiji-1747185052",
@@ -1630,7 +1676,7 @@
     "tech_score": 84,
     "deal_score": 58.9,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:34.230672"
+    "last_verified": "2026-12-25T22:30:02.422721"
   },
   {
     "id": "kijiji-1745761355",
@@ -1653,7 +1699,7 @@
     "tech_score": 84,
     "deal_score": 58.9,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:34.230704"
+    "last_verified": "2026-12-25T22:30:02.422753"
   },
   {
     "id": "kijiji-1746490187",
@@ -1676,7 +1722,7 @@
     "tech_score": 83,
     "deal_score": 58.1,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:36.967262"
+    "last_verified": "2026-12-25T22:30:06.349533"
   },
   {
     "id": "kijiji-1747684408",
@@ -1699,7 +1745,7 @@
     "tech_score": 83,
     "deal_score": 58.1,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:36.967267"
+    "last_verified": "2026-12-25T22:30:06.349538"
   },
   {
     "id": "kijiji-1745255268",
@@ -1722,7 +1768,7 @@
     "tech_score": 83,
     "deal_score": 57.3,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:32.324258"
+    "last_verified": "2026-12-25T22:30:00.314146"
   },
   {
     "id": "kijiji-1743909205",
@@ -1745,7 +1791,7 @@
     "tech_score": 85,
     "deal_score": 56.7,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:29.965613"
+    "last_verified": "2026-12-25T22:29:57.369888"
   },
   {
     "id": "kijiji-1746533688",
@@ -1768,7 +1814,7 @@
     "tech_score": 85,
     "deal_score": 56.7,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:29.965624"
+    "last_verified": "2026-12-25T22:29:57.369899"
   },
   {
     "id": "kijiji-1747760653",
@@ -1791,7 +1837,7 @@
     "tech_score": 85,
     "deal_score": 56.7,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:29.965654"
+    "last_verified": "2026-12-25T22:29:57.369930"
   },
   {
     "id": "kijiji-1747486927",
@@ -1814,7 +1860,7 @@
     "tech_score": 85,
     "deal_score": 56.2,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:42.802662"
+    "last_verified": "2026-12-25T22:30:11.589554"
   },
   {
     "id": "kijiji-1742610692",
@@ -1837,7 +1883,7 @@
     "tech_score": 83,
     "deal_score": 55.0,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:32.324324"
+    "last_verified": "2026-12-25T22:30:00.314218"
   },
   {
     "id": "kijiji-1747359037",
@@ -1860,17 +1906,17 @@
     "tech_score": 83,
     "deal_score": 54.7,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:36.967322"
+    "last_verified": "2026-12-25T22:30:06.349602"
   },
   {
-    "id": "kijiji-1746101602",
-    "title": "2022 Toyota Corolla L | Cam\u00e9ra | Carplay | Android | A/C | Bluet",
+    "id": "kijiji-1744901125",
+    "title": "2022 Toyota Corolla LE",
     "year": 2022,
     "price": 19990.0,
     "km": 62000,
     "location": "Gatineau / Ottawa",
     "source": "Kijiji Direct Ad",
-    "url": "https://www.kijiji.ca/v-cars-trucks/ville-de-montreal/2022-toyota-corolla-l-camera-carplay-android-a-c-bluet/1746101602",
+    "url": "https://www.kijiji.ca/v-cars-trucks/ottawa/2022-toyota-corolla-le/1744901125",
     "model_id": "toyota-corolla",
     "make": "Toyota",
     "model": "Corolla",
@@ -1883,7 +1929,7 @@
     "tech_score": 81,
     "deal_score": 52.1,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:22.081003"
+    "last_verified": "2026-12-25T22:29:49.021011"
   },
   {
     "id": "kijiji-1747526437",
@@ -1906,7 +1952,7 @@
     "tech_score": 86,
     "deal_score": 51.5,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:25.173146"
+    "last_verified": "2026-12-25T22:29:51.830823"
   },
   {
     "id": "kijiji-1740107045",
@@ -1929,7 +1975,7 @@
     "tech_score": 86,
     "deal_score": 50.9,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:25.173136"
+    "last_verified": "2026-12-25T22:29:51.830813"
   },
   {
     "id": "kijiji-1746183602",
@@ -1952,7 +1998,7 @@
     "tech_score": 83,
     "deal_score": 49.8,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:36.967293"
+    "last_verified": "2026-12-25T22:30:06.349565"
   },
   {
     "id": "kijiji-1746228524",
@@ -1975,7 +2021,7 @@
     "tech_score": 83,
     "deal_score": 49.3,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:32.324314"
+    "last_verified": "2026-12-25T22:30:00.314201"
   },
   {
     "id": "kijiji-1743864370",
@@ -1998,7 +2044,7 @@
     "tech_score": 85,
     "deal_score": 49.0,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:29.965640"
+    "last_verified": "2026-12-25T22:29:57.369920"
   },
   {
     "id": "kijiji-1746405051",
@@ -2021,7 +2067,7 @@
     "tech_score": 85,
     "deal_score": 49.0,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:29.965685"
+    "last_verified": "2026-12-25T22:29:57.369962"
   },
   {
     "id": "kijiji-1746620212",
@@ -2044,7 +2090,7 @@
     "tech_score": 85,
     "deal_score": 48.8,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:42.802635"
+    "last_verified": "2026-12-25T22:30:11.589526"
   },
   {
     "id": "kijiji-1747834421",
@@ -2067,7 +2113,53 @@
     "tech_score": 81,
     "deal_score": 47.8,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:22.081062"
+    "last_verified": "2026-12-25T22:29:49.021006"
+  },
+  {
+    "id": "kijiji-1747486884",
+    "title": "2019 Toyota Corolla LE",
+    "year": 2019,
+    "price": 20290.0,
+    "km": 62000,
+    "location": "Gatineau / Ottawa",
+    "source": "Kijiji Direct Ad",
+    "url": "https://www.kijiji.ca/v-cars-trucks/ottawa/2019-toyota-corolla-le/1747486884",
+    "model_id": "toyota-corolla",
+    "make": "Toyota",
+    "model": "Corolla",
+    "fair_market_value": 20900.0,
+    "discount_cad": 610.0,
+    "discount_pct": 2.9,
+    "est_monthly_tco_qc": 445.75,
+    "monthly_delta_vs_current": 200.25,
+    "reliability_score": 95,
+    "tech_score": 81,
+    "deal_score": 47.8,
+    "status": "AVAILABLE",
+    "last_verified": "2026-12-25T22:29:49.021022"
+  },
+  {
+    "id": "kijiji-1746315502",
+    "title": "2019 Toyota Corolla S Hatchback",
+    "year": 2019,
+    "price": 20290.0,
+    "km": 62000,
+    "location": "Gatineau / Ottawa",
+    "source": "Kijiji Direct Ad",
+    "url": "https://www.kijiji.ca/v-cars-trucks/ottawa/2019-toyota-corolla-s-hatchback/1746315502",
+    "model_id": "toyota-corolla",
+    "make": "Toyota",
+    "model": "Corolla",
+    "fair_market_value": 20900.0,
+    "discount_cad": 610.0,
+    "discount_pct": 2.9,
+    "est_monthly_tco_qc": 445.75,
+    "monthly_delta_vs_current": 200.25,
+    "reliability_score": 95,
+    "tech_score": 81,
+    "deal_score": 47.8,
+    "status": "AVAILABLE",
+    "last_verified": "2026-12-25T22:29:49.021095"
   },
   {
     "id": "kijiji-1747347183",
@@ -2090,7 +2182,7 @@
     "tech_score": 84,
     "deal_score": 47.8,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:34.230688"
+    "last_verified": "2026-12-25T22:30:02.422737"
   },
   {
     "id": "kijiji-1747649803",
@@ -2113,30 +2205,7 @@
     "tech_score": 83,
     "deal_score": 46.4,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:36.967278"
-  },
-  {
-    "id": "kijiji-1747549147",
-    "title": "2021 Subaru Crosstrek Limited | Cuir | Si\u00e8ges Chauff | Nav | Cam",
-    "year": 2021,
-    "price": 23277.0,
-    "km": 62000,
-    "location": "Gatineau / Ottawa",
-    "source": "Kijiji Direct Ad",
-    "url": "https://www.kijiji.ca/v-cars-trucks/ville-de-montreal/2021-subaru-crosstrek-limited-cuir-sieges-chauff-nav-cam/1747549147",
-    "model_id": "subaru-crosstrek",
-    "make": "Subaru",
-    "model": "Crosstrek",
-    "fair_market_value": 23900.0,
-    "discount_cad": 623.0,
-    "discount_pct": 2.6,
-    "est_monthly_tco_qc": 514.87,
-    "monthly_delta_vs_current": 131.13,
-    "reliability_score": 85,
-    "tech_score": 83,
-    "deal_score": 46.4,
-    "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:36.967412"
+    "last_verified": "2026-12-25T22:30:06.349549"
   },
   {
     "id": "kijiji-1744089240",
@@ -2159,7 +2228,7 @@
     "tech_score": 83,
     "deal_score": 45.9,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:32.324425"
+    "last_verified": "2026-12-25T22:30:00.314324"
   },
   {
     "id": "kijiji-1747405238",
@@ -2182,7 +2251,7 @@
     "tech_score": 90,
     "deal_score": 44.9,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:40.769848"
+    "last_verified": "2026-12-25T22:30:08.706686"
   },
   {
     "id": "kijiji-1743946653",
@@ -2205,7 +2274,30 @@
     "tech_score": 83,
     "deal_score": 44.7,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:32.324405"
+    "last_verified": "2026-12-25T22:30:00.314238"
+  },
+  {
+    "id": "kijiji-1747320817",
+    "title": "2022 Toyota Corolla LE",
+    "year": 2022,
+    "price": 20590.0,
+    "km": 62000,
+    "location": "Gatineau / Ottawa",
+    "source": "Kijiji Direct Ad",
+    "url": "https://www.kijiji.ca/v-cars-trucks/ottawa/2022-toyota-corolla-le/1747320817",
+    "model_id": "toyota-corolla",
+    "make": "Toyota",
+    "model": "Corolla",
+    "fair_market_value": 20900.0,
+    "discount_cad": 310.0,
+    "discount_pct": 1.5,
+    "est_monthly_tco_qc": 450.75,
+    "monthly_delta_vs_current": 195.25,
+    "reliability_score": 95,
+    "tech_score": 81,
+    "deal_score": 43.8,
+    "status": "AVAILABLE",
+    "last_verified": "2026-12-25T22:29:49.021088"
   },
   {
     "id": "kijiji-1746272284",
@@ -2228,30 +2320,7 @@
     "tech_score": 85,
     "deal_score": 43.8,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:29.965720"
-  },
-  {
-    "id": "kijiji-1747445867",
-    "title": "2020 Honda Civic EX",
-    "year": 2020,
-    "price": 21990.0,
-    "km": 62000,
-    "location": "Gatineau / Ottawa",
-    "source": "Kijiji Direct Ad",
-    "url": "https://www.kijiji.ca/v-cars-trucks/ottawa/2020-honda-civic-ex/1747445867",
-    "model_id": "honda-civic",
-    "make": "Honda",
-    "model": "Civic",
-    "fair_market_value": 22400.0,
-    "discount_cad": 410.0,
-    "discount_pct": 1.8,
-    "est_monthly_tco_qc": 471.28,
-    "monthly_delta_vs_current": 174.72,
-    "reliability_score": 89,
-    "tech_score": 85,
-    "deal_score": 43.8,
-    "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:29.965769"
+    "last_verified": "2026-12-25T22:29:57.369997"
   },
   {
     "id": "kijiji-1747616872",
@@ -2274,7 +2343,7 @@
     "tech_score": 83,
     "deal_score": 43.3,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:32.324372"
+    "last_verified": "2026-12-25T22:30:00.314272"
   },
   {
     "id": "kijiji-1746490133",
@@ -2297,7 +2366,7 @@
     "tech_score": 83,
     "deal_score": 42.7,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:36.967253"
+    "last_verified": "2026-12-25T22:30:06.349528"
   },
   {
     "id": "kijiji-1746697933",
@@ -2320,7 +2389,7 @@
     "tech_score": 86,
     "deal_score": 42.6,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:25.173092"
+    "last_verified": "2026-12-25T22:29:51.830770"
   },
   {
     "id": "kijiji-1746046323",
@@ -2343,7 +2412,7 @@
     "tech_score": 86,
     "deal_score": 42.4,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:25.173191"
+    "last_verified": "2026-12-25T22:29:51.830868"
   },
   {
     "id": "kijiji-1746533642",
@@ -2366,7 +2435,7 @@
     "tech_score": 83,
     "deal_score": 42.2,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:32.324271"
+    "last_verified": "2026-12-25T22:30:00.314153"
   },
   {
     "id": "kijiji-1745823350",
@@ -2389,7 +2458,7 @@
     "tech_score": 83,
     "deal_score": 42.2,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:32.324350"
+    "last_verified": "2026-12-25T22:30:00.314249"
   },
   {
     "id": "kijiji-1745429952",
@@ -2412,7 +2481,7 @@
     "tech_score": 83,
     "deal_score": 42.2,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:32.324420"
+    "last_verified": "2026-12-25T22:30:00.314318"
   },
   {
     "id": "kijiji-1747359125",
@@ -2435,7 +2504,7 @@
     "tech_score": 90,
     "deal_score": 41.5,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:40.769855"
+    "last_verified": "2026-12-25T22:30:08.706652"
   },
   {
     "id": "kijiji-1747187955",
@@ -2458,7 +2527,7 @@
     "tech_score": 84,
     "deal_score": 40.3,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:34.230696"
+    "last_verified": "2026-12-25T22:30:02.422746"
   },
   {
     "id": "kijiji-1726226127",
@@ -2481,7 +2550,7 @@
     "tech_score": 84,
     "deal_score": 40.3,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:34.230711"
+    "last_verified": "2026-12-25T22:30:02.422764"
   },
   {
     "id": "kijiji-1745255275",
@@ -2504,7 +2573,7 @@
     "tech_score": 85,
     "deal_score": 40.1,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:29.965670"
+    "last_verified": "2026-12-25T22:29:57.369946"
   },
   {
     "id": "kijiji-1745200094",
@@ -2527,7 +2596,7 @@
     "tech_score": 83,
     "deal_score": 39.9,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:32.324242"
+    "last_verified": "2026-12-25T22:30:00.314123"
   },
   {
     "id": "kijiji-1747393903",
@@ -2550,7 +2619,7 @@
     "tech_score": 83,
     "deal_score": 39.9,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:32.324265"
+    "last_verified": "2026-12-25T22:30:00.314139"
   },
   {
     "id": "kijiji-1742393189",
@@ -2573,7 +2642,7 @@
     "tech_score": 83,
     "deal_score": 39.9,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:32.324281"
+    "last_verified": "2026-12-25T22:30:00.314165"
   },
   {
     "id": "kijiji-1746405071",
@@ -2596,7 +2665,7 @@
     "tech_score": 83,
     "deal_score": 39.9,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:32.324286"
+    "last_verified": "2026-12-25T22:30:00.314171"
   },
   {
     "id": "kijiji-1746404976",
@@ -2619,7 +2688,7 @@
     "tech_score": 83,
     "deal_score": 39.9,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:32.324291"
+    "last_verified": "2026-12-25T22:30:00.314176"
   },
   {
     "id": "kijiji-1747684336",
@@ -2642,7 +2711,7 @@
     "tech_score": 83,
     "deal_score": 39.9,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:32.324300"
+    "last_verified": "2026-12-25T22:30:00.314185"
   },
   {
     "id": "kijiji-1746405081",
@@ -2665,7 +2734,7 @@
     "tech_score": 83,
     "deal_score": 39.9,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:32.324305"
+    "last_verified": "2026-12-25T22:30:00.314190"
   },
   {
     "id": "kijiji-1747568464",
@@ -2688,30 +2757,7 @@
     "tech_score": 83,
     "deal_score": 39.9,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:32.324309"
-  },
-  {
-    "id": "kijiji-1746046360",
-    "title": "2023 Mazda CX-5 GS",
-    "year": 2023,
-    "price": 27590.0,
-    "km": 62000,
-    "location": "Gatineau / Ottawa",
-    "source": "Kijiji Direct Ad",
-    "url": "https://www.kijiji.ca/v-cars-trucks/ottawa/2023-mazda-cx-5-gs/1746046360",
-    "model_id": "mazda-cx5",
-    "make": "Mazda",
-    "model": "CX-5",
-    "fair_market_value": 24800.0,
-    "discount_cad": 0.0,
-    "discount_pct": 0.0,
-    "est_monthly_tco_qc": 605.06,
-    "monthly_delta_vs_current": 40.94,
-    "reliability_score": 91,
-    "tech_score": 83,
-    "deal_score": 39.9,
-    "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:32.324319"
+    "last_verified": "2026-12-25T22:30:00.314195"
   },
   {
     "id": "kijiji-1746784116",
@@ -2734,7 +2780,30 @@
     "tech_score": 83,
     "deal_score": 39.9,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:32.324330"
+    "last_verified": "2026-12-25T22:30:00.314207"
+  },
+  {
+    "id": "kijiji-1746046360",
+    "title": "2023 Mazda CX-5 GS",
+    "year": 2023,
+    "price": 27590.0,
+    "km": 62000,
+    "location": "Gatineau / Ottawa",
+    "source": "Kijiji Direct Ad",
+    "url": "https://www.kijiji.ca/v-cars-trucks/ottawa/2023-mazda-cx-5-gs/1746046360",
+    "model_id": "mazda-cx5",
+    "make": "Mazda",
+    "model": "CX-5",
+    "fair_market_value": 24800.0,
+    "discount_cad": 0.0,
+    "discount_pct": 0.0,
+    "est_monthly_tco_qc": 605.06,
+    "monthly_delta_vs_current": 40.94,
+    "reliability_score": 91,
+    "tech_score": 83,
+    "deal_score": 39.9,
+    "status": "AVAILABLE",
+    "last_verified": "2026-12-25T22:30:00.314212"
   },
   {
     "id": "kijiji-1744594481",
@@ -2757,7 +2826,7 @@
     "tech_score": 83,
     "deal_score": 39.9,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:32.324334"
+    "last_verified": "2026-12-25T22:30:00.314224"
   },
   {
     "id": "kijiji-1747188000",
@@ -2780,7 +2849,7 @@
     "tech_score": 83,
     "deal_score": 39.9,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:32.324339"
+    "last_verified": "2026-12-25T22:30:00.314229"
   },
   {
     "id": "kijiji-1745999778",
@@ -2803,7 +2872,7 @@
     "tech_score": 83,
     "deal_score": 39.9,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:32.324345"
+    "last_verified": "2026-12-25T22:30:00.314244"
   },
   {
     "id": "kijiji-1747102416",
@@ -2826,7 +2895,7 @@
     "tech_score": 83,
     "deal_score": 39.9,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:32.324360"
+    "last_verified": "2026-12-25T22:30:00.314260"
   },
   {
     "id": "kijiji-1746916131",
@@ -2849,7 +2918,7 @@
     "tech_score": 83,
     "deal_score": 39.9,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:32.324364"
+    "last_verified": "2026-12-25T22:30:00.314265"
   },
   {
     "id": "kijiji-1745645978",
@@ -2872,122 +2941,7 @@
     "tech_score": 83,
     "deal_score": 39.9,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:32.324376"
-  },
-  {
-    "id": "kijiji-1745603376",
-    "title": "2023 Mazda CX-5 GX",
-    "year": 2023,
-    "price": 26590.0,
-    "km": 62000,
-    "location": "Gatineau / Ottawa",
-    "source": "Kijiji Direct Ad",
-    "url": "https://www.kijiji.ca/v-cars-trucks/ottawa/2023-mazda-cx-5-gx/1745603376",
-    "model_id": "mazda-cx5",
-    "make": "Mazda",
-    "model": "CX-5",
-    "fair_market_value": 24800.0,
-    "discount_cad": 0.0,
-    "discount_pct": 0.0,
-    "est_monthly_tco_qc": 585.89,
-    "monthly_delta_vs_current": 60.11,
-    "reliability_score": 91,
-    "tech_score": 83,
-    "deal_score": 39.9,
-    "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:32.324385"
-  },
-  {
-    "id": "kijiji-1746927921",
-    "title": "2023 Mazda CX-5 GS",
-    "year": 2023,
-    "price": 27990.0,
-    "km": 62000,
-    "location": "Gatineau / Ottawa",
-    "source": "Kijiji Direct Ad",
-    "url": "https://www.kijiji.ca/v-cars-trucks/ottawa/2023-mazda-cx-5-gs/1746927921",
-    "model_id": "mazda-cx5",
-    "make": "Mazda",
-    "model": "CX-5",
-    "fair_market_value": 24800.0,
-    "discount_cad": 0.0,
-    "discount_pct": 0.0,
-    "est_monthly_tco_qc": 612.72,
-    "monthly_delta_vs_current": 33.28,
-    "reliability_score": 91,
-    "tech_score": 83,
-    "deal_score": 39.9,
-    "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:32.324391"
-  },
-  {
-    "id": "kijiji-1746839412",
-    "title": "2024 Mazda CX-5 GX",
-    "year": 2024,
-    "price": 27590.0,
-    "km": 62000,
-    "location": "Gatineau / Ottawa",
-    "source": "Kijiji Direct Ad",
-    "url": "https://www.kijiji.ca/v-cars-trucks/ottawa/2024-mazda-cx-5-gx/1746839412",
-    "model_id": "mazda-cx5",
-    "make": "Mazda",
-    "model": "CX-5",
-    "fair_market_value": 24800.0,
-    "discount_cad": 0.0,
-    "discount_pct": 0.0,
-    "est_monthly_tco_qc": 605.06,
-    "monthly_delta_vs_current": 40.94,
-    "reliability_score": 91,
-    "tech_score": 83,
-    "deal_score": 39.9,
-    "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:32.324400"
-  },
-  {
-    "id": "kijiji-1744133399",
-    "title": "2023 Mazda CX-5 Signature",
-    "year": 2023,
-    "price": 24990.0,
-    "km": 62000,
-    "location": "Gatineau / Ottawa",
-    "source": "Kijiji Direct Ad",
-    "url": "https://www.kijiji.ca/v-cars-trucks/ottawa/2023-mazda-cx-5-signature/1744133399",
-    "model_id": "mazda-cx5",
-    "make": "Mazda",
-    "model": "CX-5",
-    "fair_market_value": 24800.0,
-    "discount_cad": 0.0,
-    "discount_pct": 0.0,
-    "est_monthly_tco_qc": 555.23,
-    "monthly_delta_vs_current": 90.77,
-    "reliability_score": 91,
-    "tech_score": 83,
-    "deal_score": 39.9,
-    "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:32.324410"
-  },
-  {
-    "id": "kijiji-1745717645",
-    "title": "2023 Mazda CX-5 GS GS AWD",
-    "year": 2023,
-    "price": 26990.0,
-    "km": 62000,
-    "location": "Gatineau / Ottawa",
-    "source": "Kijiji Direct Ad",
-    "url": "https://www.kijiji.ca/v-cars-trucks/ottawa/2023-mazda-cx-5-gs-gs-awd/1745717645",
-    "model_id": "mazda-cx5",
-    "make": "Mazda",
-    "model": "CX-5",
-    "fair_market_value": 24800.0,
-    "discount_cad": 0.0,
-    "discount_pct": 0.0,
-    "est_monthly_tco_qc": 593.56,
-    "monthly_delta_vs_current": 52.44,
-    "reliability_score": 91,
-    "tech_score": 83,
-    "deal_score": 39.9,
-    "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:32.324430"
+    "last_verified": "2026-12-25T22:30:00.314277"
   },
   {
     "id": "kijiji-1747043244",
@@ -3010,7 +2964,99 @@
     "tech_score": 83,
     "deal_score": 39.9,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:32.324435"
+    "last_verified": "2026-12-25T22:30:00.314288"
+  },
+  {
+    "id": "kijiji-1745603376",
+    "title": "2023 Mazda CX-5 GX",
+    "year": 2023,
+    "price": 26590.0,
+    "km": 62000,
+    "location": "Gatineau / Ottawa",
+    "source": "Kijiji Direct Ad",
+    "url": "https://www.kijiji.ca/v-cars-trucks/ottawa/2023-mazda-cx-5-gx/1745603376",
+    "model_id": "mazda-cx5",
+    "make": "Mazda",
+    "model": "CX-5",
+    "fair_market_value": 24800.0,
+    "discount_cad": 0.0,
+    "discount_pct": 0.0,
+    "est_monthly_tco_qc": 585.89,
+    "monthly_delta_vs_current": 60.11,
+    "reliability_score": 91,
+    "tech_score": 83,
+    "deal_score": 39.9,
+    "status": "AVAILABLE",
+    "last_verified": "2026-12-25T22:30:00.314293"
+  },
+  {
+    "id": "kijiji-1746927921",
+    "title": "2023 Mazda CX-5 GS",
+    "year": 2023,
+    "price": 27990.0,
+    "km": 62000,
+    "location": "Gatineau / Ottawa",
+    "source": "Kijiji Direct Ad",
+    "url": "https://www.kijiji.ca/v-cars-trucks/ottawa/2023-mazda-cx-5-gs/1746927921",
+    "model_id": "mazda-cx5",
+    "make": "Mazda",
+    "model": "CX-5",
+    "fair_market_value": 24800.0,
+    "discount_cad": 0.0,
+    "discount_pct": 0.0,
+    "est_monthly_tco_qc": 612.72,
+    "monthly_delta_vs_current": 33.28,
+    "reliability_score": 91,
+    "tech_score": 83,
+    "deal_score": 39.9,
+    "status": "AVAILABLE",
+    "last_verified": "2026-12-25T22:30:00.314298"
+  },
+  {
+    "id": "kijiji-1746839412",
+    "title": "2024 Mazda CX-5 GX",
+    "year": 2024,
+    "price": 27590.0,
+    "km": 62000,
+    "location": "Gatineau / Ottawa",
+    "source": "Kijiji Direct Ad",
+    "url": "https://www.kijiji.ca/v-cars-trucks/ottawa/2024-mazda-cx-5-gx/1746839412",
+    "model_id": "mazda-cx5",
+    "make": "Mazda",
+    "model": "CX-5",
+    "fair_market_value": 24800.0,
+    "discount_cad": 0.0,
+    "discount_pct": 0.0,
+    "est_monthly_tco_qc": 605.06,
+    "monthly_delta_vs_current": 40.94,
+    "reliability_score": 91,
+    "tech_score": 83,
+    "deal_score": 39.9,
+    "status": "AVAILABLE",
+    "last_verified": "2026-12-25T22:30:00.314308"
+  },
+  {
+    "id": "kijiji-1745717645",
+    "title": "2023 Mazda CX-5 GS GS AWD",
+    "year": 2023,
+    "price": 26990.0,
+    "km": 62000,
+    "location": "Gatineau / Ottawa",
+    "source": "Kijiji Direct Ad",
+    "url": "https://www.kijiji.ca/v-cars-trucks/ottawa/2023-mazda-cx-5-gs-gs-awd/1745717645",
+    "model_id": "mazda-cx5",
+    "make": "Mazda",
+    "model": "CX-5",
+    "fair_market_value": 24800.0,
+    "discount_cad": 0.0,
+    "discount_pct": 0.0,
+    "est_monthly_tco_qc": 593.56,
+    "monthly_delta_vs_current": 52.44,
+    "reliability_score": 91,
+    "tech_score": 83,
+    "deal_score": 39.9,
+    "status": "AVAILABLE",
+    "last_verified": "2026-12-25T22:30:00.314328"
   },
   {
     "id": "kijiji-1738508807",
@@ -3033,30 +3079,7 @@
     "tech_score": 83,
     "deal_score": 39.9,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:32.324440"
-  },
-  {
-    "id": "kijiji-1743760760",
-    "title": "2024 Mazda CX-30 GX",
-    "year": 2024,
-    "price": 25344.0,
-    "km": 62000,
-    "location": "Gatineau / Ottawa",
-    "source": "Kijiji Direct Ad",
-    "url": "https://www.kijiji.ca/v-cars-trucks/laval-rive-nord/2024-mazda-cx-30-gx/1743760760",
-    "model_id": "mazda-cx5",
-    "make": "Mazda",
-    "model": "CX-5",
-    "fair_market_value": 24800.0,
-    "discount_cad": 0.0,
-    "discount_pct": 0.0,
-    "est_monthly_tco_qc": 562.02,
-    "monthly_delta_vs_current": 83.98,
-    "reliability_score": 91,
-    "tech_score": 83,
-    "deal_score": 39.9,
-    "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:32.324445"
+    "last_verified": "2026-12-25T22:30:00.314334"
   },
   {
     "id": "kijiji-1747673302",
@@ -3079,7 +3102,53 @@
     "tech_score": 83,
     "deal_score": 39.9,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:32.324461"
+    "last_verified": "2026-12-25T22:30:00.314339"
+  },
+  {
+    "id": "kijiji-1743760760",
+    "title": "2024 Mazda CX-30 GX",
+    "year": 2024,
+    "price": 25344.0,
+    "km": 62000,
+    "location": "Gatineau / Ottawa",
+    "source": "Kijiji Direct Ad",
+    "url": "https://www.kijiji.ca/v-cars-trucks/laval-rive-nord/2024-mazda-cx-30-gx/1743760760",
+    "model_id": "mazda-cx5",
+    "make": "Mazda",
+    "model": "CX-5",
+    "fair_market_value": 24800.0,
+    "discount_cad": 0.0,
+    "discount_pct": 0.0,
+    "est_monthly_tco_qc": 562.02,
+    "monthly_delta_vs_current": 83.98,
+    "reliability_score": 91,
+    "tech_score": 83,
+    "deal_score": 39.9,
+    "status": "AVAILABLE",
+    "last_verified": "2026-12-25T22:30:00.314344"
+  },
+  {
+    "id": "kijiji-1744491105",
+    "title": "2022 Mazda CX-30 GT | mags | bluetooth",
+    "year": 2022,
+    "price": 24844.0,
+    "km": 62000,
+    "location": "Gatineau / Ottawa",
+    "source": "Kijiji Direct Ad",
+    "url": "https://www.kijiji.ca/v-cars-trucks/laval-rive-nord/2022-mazda-cx-30-gt-mags-bluetooth/1744491105",
+    "model_id": "mazda-cx5",
+    "make": "Mazda",
+    "model": "CX-5",
+    "fair_market_value": 24800.0,
+    "discount_cad": 0.0,
+    "discount_pct": 0.0,
+    "est_monthly_tco_qc": 552.44,
+    "monthly_delta_vs_current": 93.56,
+    "reliability_score": 91,
+    "tech_score": 83,
+    "deal_score": 39.9,
+    "status": "AVAILABLE",
+    "last_verified": "2026-12-25T22:30:00.314360"
   },
   {
     "id": "kijiji-1743943233",
@@ -3102,7 +3171,7 @@
     "tech_score": 86,
     "deal_score": 39.8,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:25.173076"
+    "last_verified": "2026-12-25T22:29:51.830754"
   },
   {
     "id": "kijiji-1746620158",
@@ -3125,7 +3194,7 @@
     "tech_score": 86,
     "deal_score": 39.8,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:25.173106"
+    "last_verified": "2026-12-25T22:29:51.830783"
   },
   {
     "id": "kijiji-1746620164",
@@ -3148,7 +3217,7 @@
     "tech_score": 86,
     "deal_score": 39.8,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:25.173111"
+    "last_verified": "2026-12-25T22:29:51.830789"
   },
   {
     "id": "kijiji-1744624777",
@@ -3171,7 +3240,7 @@
     "tech_score": 86,
     "deal_score": 39.8,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:25.173117"
+    "last_verified": "2026-12-25T22:29:51.830794"
   },
   {
     "id": "kijiji-1746447416",
@@ -3194,7 +3263,7 @@
     "tech_score": 86,
     "deal_score": 39.8,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:25.173122"
+    "last_verified": "2026-12-25T22:29:51.830803"
   },
   {
     "id": "kijiji-1747684321",
@@ -3217,7 +3286,7 @@
     "tech_score": 86,
     "deal_score": 39.8,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:25.173127"
+    "last_verified": "2026-12-25T22:29:51.830808"
   },
   {
     "id": "kijiji-1747592648",
@@ -3240,7 +3309,7 @@
     "tech_score": 86,
     "deal_score": 39.8,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:25.173141"
+    "last_verified": "2026-12-25T22:29:51.830818"
   },
   {
     "id": "kijiji-1747684368",
@@ -3263,7 +3332,7 @@
     "tech_score": 86,
     "deal_score": 39.8,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:25.173151"
+    "last_verified": "2026-12-25T22:29:51.830828"
   },
   {
     "id": "kijiji-1747760605",
@@ -3286,7 +3355,7 @@
     "tech_score": 86,
     "deal_score": 39.8,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:25.173156"
+    "last_verified": "2026-12-25T22:29:51.830832"
   },
   {
     "id": "kijiji-1746272381",
@@ -3309,7 +3378,7 @@
     "tech_score": 86,
     "deal_score": 39.8,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:25.173161"
+    "last_verified": "2026-12-25T22:29:51.830838"
   },
   {
     "id": "kijiji-1746228601",
@@ -3332,7 +3401,7 @@
     "tech_score": 86,
     "deal_score": 39.8,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:25.173171"
+    "last_verified": "2026-12-25T22:29:51.830847"
   },
   {
     "id": "kijiji-1746183591",
@@ -3355,7 +3424,7 @@
     "tech_score": 86,
     "deal_score": 39.8,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:25.173181"
+    "last_verified": "2026-12-25T22:29:51.830858"
   },
   {
     "id": "kijiji-1747486918",
@@ -3378,7 +3447,7 @@
     "tech_score": 86,
     "deal_score": 39.8,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:25.173186"
+    "last_verified": "2026-12-25T22:29:51.830863"
   },
   {
     "id": "kijiji-1747445770",
@@ -3401,53 +3470,30 @@
     "tech_score": 86,
     "deal_score": 39.8,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:25.173208"
+    "last_verified": "2026-12-25T22:29:51.830884"
   },
   {
-    "id": "kijiji-1747711605",
-    "title": "2024 Mazda Mazda3 Sport GX GX Auto FWD",
-    "year": 2024,
-    "price": 24480.0,
-    "km": 62000,
-    "location": "Gatineau / Ottawa",
-    "source": "Kijiji Direct Ad",
-    "url": "https://www.kijiji.ca/v-cars-trucks/cornwall-on/2024-mazda-mazda3-sport-gx-gx-auto-fwd/1747711605",
-    "model_id": "mazda-3-awd",
-    "make": "Mazda",
-    "model": "Mazda3",
-    "fair_market_value": 22200.0,
-    "discount_cad": 0.0,
-    "discount_pct": 0.0,
-    "est_monthly_tco_qc": 543.0,
-    "monthly_delta_vs_current": 103.0,
-    "reliability_score": 90,
-    "tech_score": 86,
-    "deal_score": 39.8,
-    "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:25.173212"
-  },
-  {
-    "id": "1746125113",
-    "title": "2025 Mazda Mazda3 Sport GS",
+    "id": "1744491106",
+    "title": "2025 Mazda Mazda3 Sport GS | mags | bluetooth",
     "year": 2025,
-    "price": 25344.0,
-    "km": 45203,
+    "price": 24544.0,
+    "km": 40850,
     "location": "Gatineau / Outaouais, QC",
     "source": "Kijiji Direct Ad",
-    "url": "https://www.kijiji.ca/v-cars-trucks/laval-rive-nord/2025-mazda-mazda3-sport-gs/1746125113",
+    "url": "https://www.kijiji.ca/v-cars-trucks/laval-rive-nord/2025-mazda-mazda3-sport-gs-mags-bluetooth/1744491106",
     "model_id": "mazda-3-awd",
     "make": "Mazda",
     "model": "Mazda3",
     "fair_market_value": 22200.0,
     "discount_cad": 0.0,
     "discount_pct": 0.0,
-    "est_monthly_tco_qc": 559.56,
-    "monthly_delta_vs_current": 86.44,
+    "est_monthly_tco_qc": 544.23,
+    "monthly_delta_vs_current": 101.77,
     "reliability_score": 90,
     "tech_score": 86,
     "deal_score": 39.8,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:25.173217"
+    "last_verified": "2026-12-25T22:29:51.830889"
   },
   {
     "id": "kijiji-1747516170",
@@ -3470,7 +3516,7 @@
     "tech_score": 81,
     "deal_score": 39.5,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:22.080956"
+    "last_verified": "2026-12-25T22:29:49.020864"
   },
   {
     "id": "kijiji-1746027460",
@@ -3493,30 +3539,7 @@
     "tech_score": 81,
     "deal_score": 39.5,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:22.080976"
-  },
-  {
-    "id": "kijiji-1746673579",
-    "title": "2023 Toyota Corolla Hatchback SE | Cam\u00e9ra de recul | App Connect",
-    "year": 2023,
-    "price": 23994.0,
-    "km": 62000,
-    "location": "Gatineau / Ottawa",
-    "source": "Kijiji Direct Ad",
-    "url": "https://www.kijiji.ca/v-cars-trucks/longueuil-rive-sud/2023-toyota-corolla-hatchback-se-camera-de-recul-app-connect/1746673579",
-    "model_id": "toyota-corolla",
-    "make": "Toyota",
-    "model": "Corolla",
-    "fair_market_value": 20900.0,
-    "discount_cad": 0.0,
-    "discount_pct": 0.0,
-    "est_monthly_tco_qc": 507.48,
-    "monthly_delta_vs_current": 138.52,
-    "reliability_score": 95,
-    "tech_score": 81,
-    "deal_score": 39.5,
-    "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:22.080986"
+    "last_verified": "2026-12-25T22:29:49.020883"
   },
   {
     "id": "kijiji-1744852281",
@@ -3539,7 +3562,76 @@
     "tech_score": 81,
     "deal_score": 39.5,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:22.080992"
+    "last_verified": "2026-12-25T22:29:49.020891"
+  },
+  {
+    "id": "kijiji-1746673579",
+    "title": "2023 Toyota Corolla Hatchback SE | Cam\u00e9ra de recul | App Connect",
+    "year": 2023,
+    "price": 23994.0,
+    "km": 62000,
+    "location": "Gatineau / Ottawa",
+    "source": "Kijiji Direct Ad",
+    "url": "https://www.kijiji.ca/v-cars-trucks/longueuil-rive-sud/2023-toyota-corolla-hatchback-se-camera-de-recul-app-connect/1746673579",
+    "model_id": "toyota-corolla",
+    "make": "Toyota",
+    "model": "Corolla",
+    "fair_market_value": 20900.0,
+    "discount_cad": 0.0,
+    "discount_pct": 0.0,
+    "est_monthly_tco_qc": 507.48,
+    "monthly_delta_vs_current": 138.52,
+    "reliability_score": 95,
+    "tech_score": 81,
+    "deal_score": 39.5,
+    "status": "AVAILABLE",
+    "last_verified": "2026-12-25T22:29:49.020900"
+  },
+  {
+    "id": "kijiji-1746665482",
+    "title": "2023 Toyota Corolla LE",
+    "year": 2023,
+    "price": 24290.0,
+    "km": 62000,
+    "location": "Gatineau / Ottawa",
+    "source": "Kijiji Direct Ad",
+    "url": "https://www.kijiji.ca/v-cars-trucks/ottawa/2023-toyota-corolla-le/1746665482",
+    "model_id": "toyota-corolla",
+    "make": "Toyota",
+    "model": "Corolla",
+    "fair_market_value": 20900.0,
+    "discount_cad": 0.0,
+    "discount_pct": 0.0,
+    "est_monthly_tco_qc": 512.99,
+    "monthly_delta_vs_current": 133.01,
+    "reliability_score": 95,
+    "tech_score": 81,
+    "deal_score": 39.5,
+    "status": "AVAILABLE",
+    "last_verified": "2026-12-25T22:29:49.020912"
+  },
+  {
+    "id": "kijiji-1746665426",
+    "title": "2023 Toyota Corolla LE",
+    "year": 2023,
+    "price": 24290.0,
+    "km": 62000,
+    "location": "Gatineau / Ottawa",
+    "source": "Kijiji Direct Ad",
+    "url": "https://www.kijiji.ca/v-cars-trucks/ottawa/2023-toyota-corolla-le/1746665426",
+    "model_id": "toyota-corolla",
+    "make": "Toyota",
+    "model": "Corolla",
+    "fair_market_value": 20900.0,
+    "discount_cad": 0.0,
+    "discount_pct": 0.0,
+    "est_monthly_tco_qc": 512.99,
+    "monthly_delta_vs_current": 133.01,
+    "reliability_score": 95,
+    "tech_score": 81,
+    "deal_score": 39.5,
+    "status": "AVAILABLE",
+    "last_verified": "2026-12-25T22:29:49.020921"
   },
   {
     "id": "kijiji-1746082236",
@@ -3562,30 +3654,30 @@
     "tech_score": 81,
     "deal_score": 39.5,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:22.081009"
+    "last_verified": "2026-12-25T22:29:49.020932"
   },
   {
-    "id": "kijiji-1747871145",
-    "title": "2020 Toyota Corolla SE",
-    "year": 2020,
-    "price": 22990.0,
+    "id": "kijiji-1747895260",
+    "title": "2022 Toyota Corolla Cross LE",
+    "year": 2022,
+    "price": 25590.0,
     "km": 62000,
     "location": "Gatineau / Ottawa",
     "source": "Kijiji Direct Ad",
-    "url": "https://www.kijiji.ca/v-cars-trucks/ottawa/2020-toyota-corolla-se/1747871145",
+    "url": "https://www.kijiji.ca/v-cars-trucks/ottawa/2022-toyota-corolla-cross-le/1747895260",
     "model_id": "toyota-corolla",
     "make": "Toyota",
     "model": "Corolla",
     "fair_market_value": 20900.0,
     "discount_cad": 0.0,
     "discount_pct": 0.0,
-    "est_monthly_tco_qc": 490.75,
-    "monthly_delta_vs_current": 155.25,
+    "est_monthly_tco_qc": 537.9,
+    "monthly_delta_vs_current": 108.1,
     "reliability_score": 95,
     "tech_score": 81,
     "deal_score": 39.5,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:22.081014"
+    "last_verified": "2026-12-25T22:29:49.020939"
   },
   {
     "id": "kijiji-1747871097",
@@ -3608,7 +3700,7 @@
     "tech_score": 81,
     "deal_score": 39.5,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:22.081025"
+    "last_verified": "2026-12-25T22:29:49.020945"
   },
   {
     "id": "kijiji-1743955093",
@@ -3631,237 +3723,30 @@
     "tech_score": 81,
     "deal_score": 39.5,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:22.081038"
+    "last_verified": "2026-12-25T22:29:49.020951"
   },
   {
-    "id": "kijiji-1747307579",
-    "title": "2024 Toyota Corolla LE LE/SUNROOF/HTD SEATS/APPLE CARPLAY/AND...",
-    "year": 2024,
-    "price": 23995.0,
+    "id": "kijiji-1747871145",
+    "title": "2020 Toyota Corolla SE",
+    "year": 2020,
+    "price": 22990.0,
     "km": 62000,
     "location": "Gatineau / Ottawa",
     "source": "Kijiji Direct Ad",
-    "url": "https://www.kijiji.ca/v-cars-trucks/belleville/2024-toyota-corolla-le-le-sunroof-htd-seats-apple-carplay-and/1747307579",
+    "url": "https://www.kijiji.ca/v-cars-trucks/ottawa/2020-toyota-corolla-se/1747871145",
     "model_id": "toyota-corolla",
     "make": "Toyota",
     "model": "Corolla",
     "fair_market_value": 20900.0,
     "discount_cad": 0.0,
     "discount_pct": 0.0,
-    "est_monthly_tco_qc": 507.5,
-    "monthly_delta_vs_current": 138.5,
+    "est_monthly_tco_qc": 490.75,
+    "monthly_delta_vs_current": 155.25,
     "reliability_score": 95,
     "tech_score": 81,
     "deal_score": 39.5,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:22.081044"
-  },
-  {
-    "id": "kijiji-1745459214",
-    "title": "Toyota Corolla LE CVT 2022 \u00e0 vendre",
-    "year": 2022,
-    "price": 22490.0,
-    "km": 62000,
-    "location": "Gatineau / Ottawa",
-    "source": "Kijiji Direct Ad",
-    "url": "https://www.kijiji.ca/v-cars-trucks/ville-de-montreal/toyota-corolla-le-cvt-2022-a-vendre/1745459214",
-    "model_id": "toyota-corolla",
-    "make": "Toyota",
-    "model": "Corolla",
-    "fair_market_value": 20900.0,
-    "discount_cad": 0.0,
-    "discount_pct": 0.0,
-    "est_monthly_tco_qc": 482.42,
-    "monthly_delta_vs_current": 163.58,
-    "reliability_score": 95,
-    "tech_score": 81,
-    "deal_score": 39.5,
-    "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:22.081050"
-  },
-  {
-    "id": "kijiji-1746056744",
-    "title": "2022 Toyota Corolla L | Cam\u00e9ra | Carplay | Android | A/C | \u00c9cran",
-    "year": 2022,
-    "price": 22495.0,
-    "km": 62000,
-    "location": "Gatineau / Ottawa",
-    "source": "Kijiji Direct Ad",
-    "url": "https://www.kijiji.ca/v-cars-trucks/ville-de-montreal/2022-toyota-corolla-l-camera-carplay-android-a-c-ecran/1746056744",
-    "model_id": "toyota-corolla",
-    "make": "Toyota",
-    "model": "Corolla",
-    "fair_market_value": 20900.0,
-    "discount_cad": 0.0,
-    "discount_pct": 0.0,
-    "est_monthly_tco_qc": 482.5,
-    "monthly_delta_vs_current": 163.5,
-    "reliability_score": 95,
-    "tech_score": 81,
-    "deal_score": 39.5,
-    "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:22.081057"
-  },
-  {
-    "id": "kijiji-1746034259",
-    "title": "2023 Toyota Corolla LE| Alerte sortie de voie |Camera de recul",
-    "year": 2023,
-    "price": 22344.0,
-    "km": 62000,
-    "location": "Gatineau / Ottawa",
-    "source": "Kijiji Direct Ad",
-    "url": "https://www.kijiji.ca/v-cars-trucks/laval-rive-nord/2023-toyota-corolla-le-alerte-sortie-de-voie-camera-de-recul/1746034259",
-    "model_id": "toyota-corolla",
-    "make": "Toyota",
-    "model": "Corolla",
-    "fair_market_value": 20900.0,
-    "discount_cad": 0.0,
-    "discount_pct": 0.0,
-    "est_monthly_tco_qc": 479.98,
-    "monthly_delta_vs_current": 166.02,
-    "reliability_score": 95,
-    "tech_score": 81,
-    "deal_score": 39.5,
-    "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:22.081068"
-  },
-  {
-    "id": "kijiji-1746034257",
-    "title": "2023 Toyota Corolla LE| Camera de recul | Vitres electriques",
-    "year": 2023,
-    "price": 22344.0,
-    "km": 62000,
-    "location": "Gatineau / Ottawa",
-    "source": "Kijiji Direct Ad",
-    "url": "https://www.kijiji.ca/v-cars-trucks/laval-rive-nord/2023-toyota-corolla-le-camera-de-recul-vitres-electriques/1746034257",
-    "model_id": "toyota-corolla",
-    "make": "Toyota",
-    "model": "Corolla",
-    "fair_market_value": 20900.0,
-    "discount_cad": 0.0,
-    "discount_pct": 0.0,
-    "est_monthly_tco_qc": 479.98,
-    "monthly_delta_vs_current": 166.02,
-    "reliability_score": 95,
-    "tech_score": 81,
-    "deal_score": 39.5,
-    "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:22.081073"
-  },
-  {
-    "id": "kijiji-1746034255",
-    "title": "2023 Toyota Corolla LE| Apple carplay sans fil | Siege chauffant",
-    "year": 2023,
-    "price": 22344.0,
-    "km": 62000,
-    "location": "Gatineau / Ottawa",
-    "source": "Kijiji Direct Ad",
-    "url": "https://www.kijiji.ca/v-cars-trucks/laval-rive-nord/2023-toyota-corolla-le-apple-carplay-sans-fil-siege-chauffant/1746034255",
-    "model_id": "toyota-corolla",
-    "make": "Toyota",
-    "model": "Corolla",
-    "fair_market_value": 20900.0,
-    "discount_cad": 0.0,
-    "discount_pct": 0.0,
-    "est_monthly_tco_qc": 479.98,
-    "monthly_delta_vs_current": 166.02,
-    "reliability_score": 95,
-    "tech_score": 81,
-    "deal_score": 39.5,
-    "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:22.081078"
-  },
-  {
-    "id": "kijiji-1745211176",
-    "title": "2023 Toyota Corolla Cross LE",
-    "year": 2023,
-    "price": 26290.0,
-    "km": 62000,
-    "location": "Gatineau / Ottawa",
-    "source": "Kijiji Direct Ad",
-    "url": "https://www.kijiji.ca/v-cars-trucks/ottawa/2023-toyota-corolla-cross-le/1745211176",
-    "model_id": "toyota-corolla",
-    "make": "Toyota",
-    "model": "Corolla",
-    "fair_market_value": 20900.0,
-    "discount_cad": 0.0,
-    "discount_pct": 0.0,
-    "est_monthly_tco_qc": 551.31,
-    "monthly_delta_vs_current": 94.69,
-    "reliability_score": 95,
-    "tech_score": 81,
-    "deal_score": 39.5,
-    "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:22.081083"
-  },
-  {
-    "id": "kijiji-1743864407",
-    "title": "2022 Toyota Corolla SE",
-    "year": 2022,
-    "price": 21590.0,
-    "km": 62000,
-    "location": "Gatineau / Ottawa",
-    "source": "Kijiji Direct Ad",
-    "url": "https://www.kijiji.ca/v-cars-trucks/ottawa/2022-toyota-corolla-se/1743864407",
-    "model_id": "toyota-corolla",
-    "make": "Toyota",
-    "model": "Corolla",
-    "fair_market_value": 20900.0,
-    "discount_cad": 0.0,
-    "discount_pct": 0.0,
-    "est_monthly_tco_qc": 467.42,
-    "monthly_delta_vs_current": 178.58,
-    "reliability_score": 95,
-    "tech_score": 81,
-    "deal_score": 39.5,
-    "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:22.081089"
-  },
-  {
-    "id": "kijiji-1747503036",
-    "title": "2022 Toyota Corolla Cross LE AWD | Mags | Cam\u00e9ra | Carplay | And",
-    "year": 2022,
-    "price": 27299.0,
-    "km": 62000,
-    "location": "Gatineau / Ottawa",
-    "source": "Kijiji Direct Ad",
-    "url": "https://www.kijiji.ca/v-cars-trucks/ville-de-montreal/2022-toyota-corolla-cross-le-awd-mags-camera-carplay-and/1747503036",
-    "model_id": "toyota-corolla",
-    "make": "Toyota",
-    "model": "Corolla",
-    "fair_market_value": 20900.0,
-    "discount_cad": 0.0,
-    "discount_pct": 0.0,
-    "est_monthly_tco_qc": 570.65,
-    "monthly_delta_vs_current": 75.35,
-    "reliability_score": 95,
-    "tech_score": 81,
-    "deal_score": 39.5,
-    "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:22.081101"
-  },
-  {
-    "id": "kijiji-1743786865",
-    "title": "2023 Toyota Corolla LE | Bluetooth | Cam\u00e9ra | Carplay | Android ",
-    "year": 2023,
-    "price": 24995.0,
-    "km": 62000,
-    "location": "Gatineau / Ottawa",
-    "source": "Kijiji Direct Ad",
-    "url": "https://www.kijiji.ca/v-cars-trucks/ville-de-montreal/2023-toyota-corolla-le-bluetooth-camera-carplay-android/1743786865",
-    "model_id": "toyota-corolla",
-    "make": "Toyota",
-    "model": "Corolla",
-    "fair_market_value": 20900.0,
-    "discount_cad": 0.0,
-    "discount_pct": 0.0,
-    "est_monthly_tco_qc": 526.5,
-    "monthly_delta_vs_current": 119.5,
-    "reliability_score": 95,
-    "tech_score": 81,
-    "deal_score": 39.5,
-    "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:22.081107"
+    "last_verified": "2026-12-25T22:29:49.020956"
   },
   {
     "id": "kijiji-1746447464",
@@ -3884,76 +3769,7 @@
     "tech_score": 81,
     "deal_score": 39.5,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:22.081112"
-  },
-  {
-    "id": "kijiji-1747722662",
-    "title": "2023 Toyota Corolla Cross LE",
-    "year": 2023,
-    "price": 26590.0,
-    "km": 62000,
-    "location": "Gatineau / Ottawa",
-    "source": "Kijiji Direct Ad",
-    "url": "https://www.kijiji.ca/v-cars-trucks/ottawa/2023-toyota-corolla-cross-le/1747722662",
-    "model_id": "toyota-corolla",
-    "make": "Toyota",
-    "model": "Corolla",
-    "fair_market_value": 20900.0,
-    "discount_cad": 0.0,
-    "discount_pct": 0.0,
-    "est_monthly_tco_qc": 557.06,
-    "monthly_delta_vs_current": 88.94,
-    "reliability_score": 95,
-    "tech_score": 81,
-    "deal_score": 39.5,
-    "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:22.081117"
-  },
-  {
-    "id": "kijiji-1747722629",
-    "title": "2021 Toyota Corolla SE",
-    "year": 2021,
-    "price": 24290.0,
-    "km": 62000,
-    "location": "Gatineau / Ottawa",
-    "source": "Kijiji Direct Ad",
-    "url": "https://www.kijiji.ca/v-cars-trucks/ottawa/2021-toyota-corolla-se/1747722629",
-    "model_id": "toyota-corolla",
-    "make": "Toyota",
-    "model": "Corolla",
-    "fair_market_value": 20900.0,
-    "discount_cad": 0.0,
-    "discount_pct": 0.0,
-    "est_monthly_tco_qc": 512.99,
-    "monthly_delta_vs_current": 133.01,
-    "reliability_score": 95,
-    "tech_score": 81,
-    "deal_score": 39.5,
-    "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:22.081122"
-  },
-  {
-    "id": "kijiji-1747693109",
-    "title": "2023 Toyota Corolla Hybrid AWD",
-    "year": 2023,
-    "price": 23495.0,
-    "km": 62000,
-    "location": "Gatineau / Ottawa",
-    "source": "Kijiji Direct Ad",
-    "url": "https://www.kijiji.ca/v-cars-trucks/ville-de-montreal/2023-toyota-corolla-hybrid-awd/1747693109",
-    "model_id": "toyota-corolla",
-    "make": "Toyota",
-    "model": "Corolla",
-    "fair_market_value": 20900.0,
-    "discount_cad": 0.0,
-    "discount_pct": 0.0,
-    "est_monthly_tco_qc": 499.17,
-    "monthly_delta_vs_current": 146.83,
-    "reliability_score": 95,
-    "tech_score": 81,
-    "deal_score": 39.5,
-    "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:22.081132"
+    "last_verified": "2026-12-25T22:29:49.020961"
   },
   {
     "id": "kijiji-1747684287",
@@ -3976,7 +3792,7 @@
     "tech_score": 81,
     "deal_score": 39.5,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:22.081137"
+    "last_verified": "2026-12-25T22:29:49.020972"
   },
   {
     "id": "kijiji-1746405037",
@@ -3999,30 +3815,99 @@
     "tech_score": 81,
     "deal_score": 39.5,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:22.081141"
+    "last_verified": "2026-12-25T22:29:49.020977"
   },
   {
-    "id": "kijiji-1747068798",
-    "title": "2022 Toyota Corolla Hatchback XSE / 5 vit M / Mags Nouvel Arriva",
-    "year": 2022,
-    "price": 22777.0,
+    "id": "kijiji-1745211176",
+    "title": "2023 Toyota Corolla Cross LE",
+    "year": 2023,
+    "price": 26290.0,
     "km": 62000,
     "location": "Gatineau / Ottawa",
     "source": "Kijiji Direct Ad",
-    "url": "https://www.kijiji.ca/v-cars-trucks/ville-de-montreal/2022-toyota-corolla-hatchback-xse-5-vit-m-mags-nouvel-arriva/1747068798",
+    "url": "https://www.kijiji.ca/v-cars-trucks/ottawa/2023-toyota-corolla-cross-le/1745211176",
     "model_id": "toyota-corolla",
     "make": "Toyota",
     "model": "Corolla",
     "fair_market_value": 20900.0,
     "discount_cad": 0.0,
     "discount_pct": 0.0,
-    "est_monthly_tco_qc": 487.2,
-    "monthly_delta_vs_current": 158.8,
+    "est_monthly_tco_qc": 551.31,
+    "monthly_delta_vs_current": 94.69,
     "reliability_score": 95,
     "tech_score": 81,
     "deal_score": 39.5,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:22.081146"
+    "last_verified": "2026-12-25T22:29:49.020981"
+  },
+  {
+    "id": "kijiji-1743864407",
+    "title": "2022 Toyota Corolla SE",
+    "year": 2022,
+    "price": 21590.0,
+    "km": 62000,
+    "location": "Gatineau / Ottawa",
+    "source": "Kijiji Direct Ad",
+    "url": "https://www.kijiji.ca/v-cars-trucks/ottawa/2022-toyota-corolla-se/1743864407",
+    "model_id": "toyota-corolla",
+    "make": "Toyota",
+    "model": "Corolla",
+    "fair_market_value": 20900.0,
+    "discount_cad": 0.0,
+    "discount_pct": 0.0,
+    "est_monthly_tco_qc": 467.42,
+    "monthly_delta_vs_current": 178.58,
+    "reliability_score": 95,
+    "tech_score": 81,
+    "deal_score": 39.5,
+    "status": "AVAILABLE",
+    "last_verified": "2026-12-25T22:29:49.020986"
+  },
+  {
+    "id": "kijiji-1747722662",
+    "title": "2023 Toyota Corolla Cross LE",
+    "year": 2023,
+    "price": 26590.0,
+    "km": 62000,
+    "location": "Gatineau / Ottawa",
+    "source": "Kijiji Direct Ad",
+    "url": "https://www.kijiji.ca/v-cars-trucks/ottawa/2023-toyota-corolla-cross-le/1747722662",
+    "model_id": "toyota-corolla",
+    "make": "Toyota",
+    "model": "Corolla",
+    "fair_market_value": 20900.0,
+    "discount_cad": 0.0,
+    "discount_pct": 0.0,
+    "est_monthly_tco_qc": 557.06,
+    "monthly_delta_vs_current": 88.94,
+    "reliability_score": 95,
+    "tech_score": 81,
+    "deal_score": 39.5,
+    "status": "AVAILABLE",
+    "last_verified": "2026-12-25T22:29:49.020996"
+  },
+  {
+    "id": "kijiji-1747722629",
+    "title": "2021 Toyota Corolla SE",
+    "year": 2021,
+    "price": 24290.0,
+    "km": 62000,
+    "location": "Gatineau / Ottawa",
+    "source": "Kijiji Direct Ad",
+    "url": "https://www.kijiji.ca/v-cars-trucks/ottawa/2021-toyota-corolla-se/1747722629",
+    "model_id": "toyota-corolla",
+    "make": "Toyota",
+    "model": "Corolla",
+    "fair_market_value": 20900.0,
+    "discount_cad": 0.0,
+    "discount_pct": 0.0,
+    "est_monthly_tco_qc": 512.99,
+    "monthly_delta_vs_current": 133.01,
+    "reliability_score": 95,
+    "tech_score": 81,
+    "deal_score": 39.5,
+    "status": "AVAILABLE",
+    "last_verified": "2026-12-25T22:29:49.021001"
   },
   {
     "id": "kijiji-1747349451",
@@ -4045,76 +3930,145 @@
     "tech_score": 81,
     "deal_score": 39.5,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:22.081151"
+    "last_verified": "2026-12-25T22:29:49.021017"
   },
   {
-    "id": "1746650408",
-    "title": "2025 Toyota Corolla XSE",
-    "year": 2025,
-    "price": 21450.0,
-    "km": 64000,
-    "location": "Gatineau / Outaouais, QC",
+    "id": "kijiji-1744855142",
+    "title": "2023 Toyota Corolla",
+    "year": 2023,
+    "price": 21290.0,
+    "km": 62000,
+    "location": "Gatineau / Ottawa",
     "source": "Kijiji Direct Ad",
-    "url": "https://www.kijiji.ca/v-cars-trucks/ottawa/2025-toyota-corolla-xse/1746650408",
+    "url": "https://www.kijiji.ca/v-cars-trucks/ottawa/2023-toyota-corolla/1744855142",
     "model_id": "toyota-corolla",
     "make": "Toyota",
     "model": "Corolla",
     "fair_market_value": 20900.0,
     "discount_cad": 0.0,
     "discount_pct": 0.0,
-    "est_monthly_tco_qc": 465.08,
-    "monthly_delta_vs_current": 180.92,
+    "est_monthly_tco_qc": 462.42,
+    "monthly_delta_vs_current": 183.58,
     "reliability_score": 95,
     "tech_score": 81,
     "deal_score": 39.5,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:22.081161"
+    "last_verified": "2026-12-25T22:29:49.021026"
   },
   {
-    "id": "kijiji-1745658823",
-    "title": "2024 Subaru Crosstrek Onyx / Toit ouvrant / Mags 18'' / Cruise J",
-    "year": 2024,
-    "price": 27997.0,
+    "id": "kijiji-1745459214",
+    "title": "Toyota Corolla LE CVT 2022 \u00e0 vendre",
+    "year": 2022,
+    "price": 22490.0,
     "km": 62000,
     "location": "Gatineau / Ottawa",
     "source": "Kijiji Direct Ad",
-    "url": "https://www.kijiji.ca/v-cars-trucks/ville-de-montreal/2024-subaru-crosstrek-onyx-toit-ouvrant-mags-18-cruise-j/1745658823",
-    "model_id": "subaru-crosstrek",
-    "make": "Subaru",
-    "model": "Crosstrek",
-    "fair_market_value": 23900.0,
+    "url": "https://www.kijiji.ca/v-cars-trucks/ville-de-montreal/toyota-corolla-le-cvt-2022-a-vendre/1745459214",
+    "model_id": "toyota-corolla",
+    "make": "Toyota",
+    "model": "Corolla",
+    "fair_market_value": 20900.0,
     "discount_cad": 0.0,
     "discount_pct": 0.0,
-    "est_monthly_tco_qc": 603.36,
-    "monthly_delta_vs_current": 42.64,
-    "reliability_score": 85,
-    "tech_score": 83,
-    "deal_score": 39.0,
+    "est_monthly_tco_qc": 482.42,
+    "monthly_delta_vs_current": 163.58,
+    "reliability_score": 95,
+    "tech_score": 81,
+    "deal_score": 39.5,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:36.967203"
+    "last_verified": "2026-12-25T22:29:49.021031"
   },
   {
-    "id": "kijiji-1747132931",
-    "title": "2024 Subaru Crosstrek Convenience | Cruise Control",
-    "year": 2024,
-    "price": 26936.0,
+    "id": "kijiji-1747693109",
+    "title": "2023 Toyota Corolla Hybrid AWD",
+    "year": 2023,
+    "price": 23495.0,
     "km": 62000,
     "location": "Gatineau / Ottawa",
     "source": "Kijiji Direct Ad",
-    "url": "https://www.kijiji.ca/v-cars-trucks/windsor-area-on/2024-subaru-crosstrek-convenience-cruise-control/1747132931",
-    "model_id": "subaru-crosstrek",
-    "make": "Subaru",
-    "model": "Crosstrek",
-    "fair_market_value": 23900.0,
+    "url": "https://www.kijiji.ca/v-cars-trucks/ville-de-montreal/2023-toyota-corolla-hybrid-awd/1747693109",
+    "model_id": "toyota-corolla",
+    "make": "Toyota",
+    "model": "Corolla",
+    "fair_market_value": 20900.0,
     "discount_cad": 0.0,
     "discount_pct": 0.0,
-    "est_monthly_tco_qc": 583.03,
-    "monthly_delta_vs_current": 62.97,
-    "reliability_score": 85,
-    "tech_score": 83,
-    "deal_score": 39.0,
+    "est_monthly_tco_qc": 499.17,
+    "monthly_delta_vs_current": 146.83,
+    "reliability_score": 95,
+    "tech_score": 81,
+    "deal_score": 39.5,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:36.967218"
+    "last_verified": "2026-12-25T22:29:49.021046"
+  },
+  {
+    "id": "kijiji-1745999558",
+    "title": "2024 Toyota Corolla LE",
+    "year": 2024,
+    "price": 22590.0,
+    "km": 62000,
+    "location": "Gatineau / Ottawa",
+    "source": "Kijiji Direct Ad",
+    "url": "https://www.kijiji.ca/v-cars-trucks/ottawa/2024-toyota-corolla-le/1745999558",
+    "model_id": "toyota-corolla",
+    "make": "Toyota",
+    "model": "Corolla",
+    "fair_market_value": 20900.0,
+    "discount_cad": 0.0,
+    "discount_pct": 0.0,
+    "est_monthly_tco_qc": 484.08,
+    "monthly_delta_vs_current": 161.92,
+    "reliability_score": 95,
+    "tech_score": 81,
+    "deal_score": 39.5,
+    "status": "AVAILABLE",
+    "last_verified": "2026-12-25T22:29:49.021081"
+  },
+  {
+    "id": "kijiji-1739041421",
+    "title": "2024 Toyota Corolla",
+    "year": 2024,
+    "price": 22500.0,
+    "km": 62000,
+    "location": "Gatineau / Ottawa",
+    "source": "Kijiji Direct Ad",
+    "url": "https://www.kijiji.ca/v-cars-trucks/longueuil-rive-sud/2024-toyota-corolla/1739041421",
+    "model_id": "toyota-corolla",
+    "make": "Toyota",
+    "model": "Corolla",
+    "fair_market_value": 20900.0,
+    "discount_cad": 0.0,
+    "discount_pct": 0.0,
+    "est_monthly_tco_qc": 482.58,
+    "monthly_delta_vs_current": 163.42,
+    "reliability_score": 95,
+    "tech_score": 81,
+    "deal_score": 39.5,
+    "status": "AVAILABLE",
+    "last_verified": "2026-12-25T22:29:49.021102"
+  },
+  {
+    "id": "1746436798",
+    "title": "2025 Toyota Corolla LE",
+    "year": 2025,
+    "price": 24744.0,
+    "km": 34656,
+    "location": "Gatineau / Outaouais, QC",
+    "source": "Kijiji Direct Ad",
+    "url": "https://www.kijiji.ca/v-cars-trucks/laval-rive-nord/2025-toyota-corolla-le/1746436798",
+    "model_id": "toyota-corolla",
+    "make": "Toyota",
+    "model": "Corolla",
+    "fair_market_value": 20900.0,
+    "discount_cad": 0.0,
+    "discount_pct": 0.0,
+    "est_monthly_tco_qc": 521.69,
+    "monthly_delta_vs_current": 124.31,
+    "reliability_score": 95,
+    "tech_score": 81,
+    "deal_score": 39.5,
+    "status": "AVAILABLE",
+    "last_verified": "2026-12-25T22:29:49.021116"
   },
   {
     "id": "kijiji-1745679177",
@@ -4137,7 +4091,53 @@
     "tech_score": 83,
     "deal_score": 39.0,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:36.967226"
+    "last_verified": "2026-12-25T22:30:06.349459"
+  },
+  {
+    "id": "kijiji-1747132931",
+    "title": "2024 Subaru Crosstrek Convenience | Cruise Control",
+    "year": 2024,
+    "price": 26936.0,
+    "km": 62000,
+    "location": "Gatineau / Ottawa",
+    "source": "Kijiji Direct Ad",
+    "url": "https://www.kijiji.ca/v-cars-trucks/windsor-area-on/2024-subaru-crosstrek-convenience-cruise-control/1747132931",
+    "model_id": "subaru-crosstrek",
+    "make": "Subaru",
+    "model": "Crosstrek",
+    "fair_market_value": 23900.0,
+    "discount_cad": 0.0,
+    "discount_pct": 0.0,
+    "est_monthly_tco_qc": 583.03,
+    "monthly_delta_vs_current": 62.97,
+    "reliability_score": 85,
+    "tech_score": 83,
+    "deal_score": 39.0,
+    "status": "AVAILABLE",
+    "last_verified": "2026-12-25T22:30:06.349477"
+  },
+  {
+    "id": "kijiji-1745658823",
+    "title": "2024 Subaru Crosstrek Onyx / Toit ouvrant / Mags 18'' / Cruise J",
+    "year": 2024,
+    "price": 27997.0,
+    "km": 62000,
+    "location": "Gatineau / Ottawa",
+    "source": "Kijiji Direct Ad",
+    "url": "https://www.kijiji.ca/v-cars-trucks/ville-de-montreal/2024-subaru-crosstrek-onyx-toit-ouvrant-mags-18-cruise-j/1745658823",
+    "model_id": "subaru-crosstrek",
+    "make": "Subaru",
+    "model": "Crosstrek",
+    "fair_market_value": 23900.0,
+    "discount_cad": 0.0,
+    "discount_pct": 0.0,
+    "est_monthly_tco_qc": 603.36,
+    "monthly_delta_vs_current": 42.64,
+    "reliability_score": 85,
+    "tech_score": 83,
+    "deal_score": 39.0,
+    "status": "AVAILABLE",
+    "last_verified": "2026-12-25T22:30:06.349485"
   },
   {
     "id": "kijiji-1747807475",
@@ -4160,7 +4160,53 @@
     "tech_score": 83,
     "deal_score": 39.0,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:36.967231"
+    "last_verified": "2026-12-25T22:30:06.349491"
+  },
+  {
+    "id": "kijiji-1746665421",
+    "title": "2024 Subaru Crosstrek Touring",
+    "year": 2024,
+    "price": 27590.0,
+    "km": 62000,
+    "location": "Gatineau / Ottawa",
+    "source": "Kijiji Direct Ad",
+    "url": "https://www.kijiji.ca/v-cars-trucks/ottawa/2024-subaru-crosstrek-touring/1746665421",
+    "model_id": "subaru-crosstrek",
+    "make": "Subaru",
+    "model": "Crosstrek",
+    "fair_market_value": 23900.0,
+    "discount_cad": 0.0,
+    "discount_pct": 0.0,
+    "est_monthly_tco_qc": 595.56,
+    "monthly_delta_vs_current": 50.44,
+    "reliability_score": 85,
+    "tech_score": 83,
+    "deal_score": 39.0,
+    "status": "AVAILABLE",
+    "last_verified": "2026-12-25T22:30:06.349496"
+  },
+  {
+    "id": "kijiji-1747895221",
+    "title": "2021 Subaru Crosstrek Touring",
+    "year": 2021,
+    "price": 25990.0,
+    "km": 62000,
+    "location": "Gatineau / Ottawa",
+    "source": "Kijiji Direct Ad",
+    "url": "https://www.kijiji.ca/v-cars-trucks/ottawa/2021-subaru-crosstrek-touring/1747895221",
+    "model_id": "subaru-crosstrek",
+    "make": "Subaru",
+    "model": "Crosstrek",
+    "fair_market_value": 23900.0,
+    "discount_cad": 0.0,
+    "discount_pct": 0.0,
+    "est_monthly_tco_qc": 564.9,
+    "monthly_delta_vs_current": 81.1,
+    "reliability_score": 85,
+    "tech_score": 83,
+    "deal_score": 39.0,
+    "status": "AVAILABLE",
+    "last_verified": "2026-12-25T22:30:06.349502"
   },
   {
     "id": "kijiji-1746533739",
@@ -4183,7 +4229,7 @@
     "tech_score": 83,
     "deal_score": 39.0,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:36.967237"
+    "last_verified": "2026-12-25T22:30:06.349507"
   },
   {
     "id": "kijiji-1747798316",
@@ -4206,7 +4252,7 @@
     "tech_score": 83,
     "deal_score": 39.0,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:36.967242"
+    "last_verified": "2026-12-25T22:30:06.349512"
   },
   {
     "id": "kijiji-1746911477",
@@ -4229,7 +4275,7 @@
     "tech_score": 83,
     "deal_score": 39.0,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:36.967247"
+    "last_verified": "2026-12-25T22:30:06.349521"
   },
   {
     "id": "kijiji-1747684314",
@@ -4252,7 +4298,7 @@
     "tech_score": 83,
     "deal_score": 39.0,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:36.967273"
+    "last_verified": "2026-12-25T22:30:06.349544"
   },
   {
     "id": "kijiji-1747649635",
@@ -4275,7 +4321,7 @@
     "tech_score": 83,
     "deal_score": 39.0,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:36.967283"
+    "last_verified": "2026-12-25T22:30:06.349554"
   },
   {
     "id": "kijiji-1744993967",
@@ -4298,7 +4344,7 @@
     "tech_score": 83,
     "deal_score": 39.0,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:36.967288"
+    "last_verified": "2026-12-25T22:30:06.349560"
   },
   {
     "id": "kijiji-1747486972",
@@ -4321,7 +4367,7 @@
     "tech_score": 83,
     "deal_score": 39.0,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:36.967297"
+    "last_verified": "2026-12-25T22:30:06.349569"
   },
   {
     "id": "kijiji-1747445895",
@@ -4344,76 +4390,7 @@
     "tech_score": 83,
     "deal_score": 39.0,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:36.967302"
-  },
-  {
-    "id": "kijiji-1747359083",
-    "title": "2021 Subaru Crosstrek Touring",
-    "year": 2021,
-    "price": 24290.0,
-    "km": 62000,
-    "location": "Gatineau / Ottawa",
-    "source": "Kijiji Direct Ad",
-    "url": "https://www.kijiji.ca/v-cars-trucks/ottawa/2021-subaru-crosstrek-touring/1747359083",
-    "model_id": "subaru-crosstrek",
-    "make": "Subaru",
-    "model": "Crosstrek",
-    "fair_market_value": 23900.0,
-    "discount_cad": 0.0,
-    "discount_pct": 0.0,
-    "est_monthly_tco_qc": 532.33,
-    "monthly_delta_vs_current": 113.67,
-    "reliability_score": 85,
-    "tech_score": 83,
-    "deal_score": 39.0,
-    "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:36.967327"
-  },
-  {
-    "id": "kijiji-1745176868",
-    "title": "2024 Subaru Crosstrek CONVENIENCE, CAM\u00c9RA RECUL, CARPLAY",
-    "year": 2024,
-    "price": 24493.0,
-    "km": 62000,
-    "location": "Gatineau / Ottawa",
-    "source": "Kijiji Direct Ad",
-    "url": "https://www.kijiji.ca/v-cars-trucks/longueuil-rive-sud/2024-subaru-crosstrek-convenience-camera-recul-carplay/1745176868",
-    "model_id": "subaru-crosstrek",
-    "make": "Subaru",
-    "model": "Crosstrek",
-    "fair_market_value": 23900.0,
-    "discount_cad": 0.0,
-    "discount_pct": 0.0,
-    "est_monthly_tco_qc": 536.22,
-    "monthly_delta_vs_current": 109.78,
-    "reliability_score": 85,
-    "tech_score": 83,
-    "deal_score": 39.0,
-    "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:36.967333"
-  },
-  {
-    "id": "kijiji-1745994774",
-    "title": "2024 Subaru Crosstrek Touring",
-    "year": 2024,
-    "price": 25555.0,
-    "km": 62000,
-    "location": "Gatineau / Ottawa",
-    "source": "Kijiji Direct Ad",
-    "url": "https://www.kijiji.ca/v-cars-trucks/longueuil-rive-sud/2024-subaru-crosstrek-touring/1745994774",
-    "model_id": "subaru-crosstrek",
-    "make": "Subaru",
-    "model": "Crosstrek",
-    "fair_market_value": 23900.0,
-    "discount_cad": 0.0,
-    "discount_pct": 0.0,
-    "est_monthly_tco_qc": 556.57,
-    "monthly_delta_vs_current": 89.43,
-    "reliability_score": 85,
-    "tech_score": 83,
-    "deal_score": 39.0,
-    "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:36.967338"
+    "last_verified": "2026-12-25T22:30:06.349574"
   },
   {
     "id": "kijiji-1746622139",
@@ -4436,260 +4413,76 @@
     "tech_score": 83,
     "deal_score": 39.0,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:36.967343"
+    "last_verified": "2026-12-25T22:30:06.349582"
   },
   {
-    "id": "kijiji-1745217612",
-    "title": "2024 Subaru Crosstrek Touring SIEGES CHAUFFANT BLUETOOTH CAMERA ",
-    "year": 2024,
-    "price": 24995.0,
-    "km": 62000,
-    "location": "Gatineau / Ottawa",
-    "source": "Kijiji Direct Ad",
-    "url": "https://www.kijiji.ca/v-cars-trucks/longueuil-rive-sud/2024-subaru-crosstrek-touring-sieges-chauffant-bluetooth-camera/1745217612",
-    "model_id": "subaru-crosstrek",
-    "make": "Subaru",
-    "model": "Crosstrek",
-    "fair_market_value": 23900.0,
-    "discount_cad": 0.0,
-    "discount_pct": 0.0,
-    "est_monthly_tco_qc": 545.83,
-    "monthly_delta_vs_current": 100.17,
-    "reliability_score": 85,
-    "tech_score": 83,
-    "deal_score": 39.0,
-    "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:36.967350"
-  },
-  {
-    "id": "kijiji-1743591142",
-    "title": "2024 Subaru Crosstrek Onyx / Toit ouvrant / Apple CarPlay Jantes",
-    "year": 2024,
-    "price": 26735.0,
-    "km": 62000,
-    "location": "Gatineau / Ottawa",
-    "source": "Kijiji Direct Ad",
-    "url": "https://www.kijiji.ca/v-cars-trucks/ville-de-montreal/2024-subaru-crosstrek-onyx-toit-ouvrant-apple-carplay-jantes/1743591142",
-    "model_id": "subaru-crosstrek",
-    "make": "Subaru",
-    "model": "Crosstrek",
-    "fair_market_value": 23900.0,
-    "discount_cad": 0.0,
-    "discount_pct": 0.0,
-    "est_monthly_tco_qc": 579.18,
-    "monthly_delta_vs_current": 66.82,
-    "reliability_score": 85,
-    "tech_score": 83,
-    "deal_score": 39.0,
-    "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:36.967356"
-  },
-  {
-    "id": "kijiji-1745912287",
-    "title": "2021 Subaru Crosstrek Sport",
+    "id": "kijiji-1747359083",
+    "title": "2021 Subaru Crosstrek Touring",
     "year": 2021,
-    "price": 25290.0,
+    "price": 24290.0,
     "km": 62000,
     "location": "Gatineau / Ottawa",
     "source": "Kijiji Direct Ad",
-    "url": "https://www.kijiji.ca/v-cars-trucks/ottawa/2021-subaru-crosstrek-sport/1745912287",
+    "url": "https://www.kijiji.ca/v-cars-trucks/ottawa/2021-subaru-crosstrek-touring/1747359083",
     "model_id": "subaru-crosstrek",
     "make": "Subaru",
     "model": "Crosstrek",
     "fair_market_value": 23900.0,
     "discount_cad": 0.0,
     "discount_pct": 0.0,
-    "est_monthly_tco_qc": 551.49,
-    "monthly_delta_vs_current": 94.51,
+    "est_monthly_tco_qc": 532.33,
+    "monthly_delta_vs_current": 113.67,
     "reliability_score": 85,
     "tech_score": 83,
     "deal_score": 39.0,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:36.967360"
+    "last_verified": "2026-12-25T22:30:06.349607"
   },
   {
-    "id": "kijiji-1747307583",
-    "title": "2024 Subaru Crosstrek Convenience AWD/HTD SEATS/EYESIGHT/ADAP...",
+    "id": "kijiji-1745176868",
+    "title": "2024 Subaru Crosstrek CONVENIENCE, CAM\u00c9RA RECUL, CARPLAY",
     "year": 2024,
-    "price": 25495.0,
+    "price": 24493.0,
     "km": 62000,
     "location": "Gatineau / Ottawa",
     "source": "Kijiji Direct Ad",
-    "url": "https://www.kijiji.ca/v-cars-trucks/belleville/2024-subaru-crosstrek-convenience-awd-htd-seats-eyesight-adap/1747307583",
+    "url": "https://www.kijiji.ca/v-cars-trucks/longueuil-rive-sud/2024-subaru-crosstrek-convenience-camera-recul-carplay/1745176868",
     "model_id": "subaru-crosstrek",
     "make": "Subaru",
     "model": "Crosstrek",
     "fair_market_value": 23900.0,
     "discount_cad": 0.0,
     "discount_pct": 0.0,
-    "est_monthly_tco_qc": 555.42,
-    "monthly_delta_vs_current": 90.58,
+    "est_monthly_tco_qc": 536.22,
+    "monthly_delta_vs_current": 109.78,
     "reliability_score": 85,
     "tech_score": 83,
     "deal_score": 39.0,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:36.967365"
+    "last_verified": "2026-12-25T22:30:06.349613"
   },
   {
-    "id": "kijiji-1746695399",
-    "title": "2024 Subaru Crosstrek Touring TOURING/AWD/EYESIGHT/HTD SEATS/...",
-    "year": 2024,
-    "price": 25495.0,
-    "km": 62000,
-    "location": "Gatineau / Ottawa",
-    "source": "Kijiji Direct Ad",
-    "url": "https://www.kijiji.ca/v-cars-trucks/belleville/2024-subaru-crosstrek-touring-touring-awd-eyesight-htd-seats/1746695399",
-    "model_id": "subaru-crosstrek",
-    "make": "Subaru",
-    "model": "Crosstrek",
-    "fair_market_value": 23900.0,
-    "discount_cad": 0.0,
-    "discount_pct": 0.0,
-    "est_monthly_tco_qc": 555.42,
-    "monthly_delta_vs_current": 90.58,
-    "reliability_score": 85,
-    "tech_score": 83,
-    "deal_score": 39.0,
-    "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:36.967370"
-  },
-  {
-    "id": "kijiji-1745172149",
-    "title": "2024 Subaru Crosstrek Onyx AWD TOIT OUVRANT JANTES",
-    "year": 2024,
-    "price": 26599.0,
-    "km": 62000,
-    "location": "Gatineau / Ottawa",
-    "source": "Kijiji Direct Ad",
-    "url": "https://www.kijiji.ca/v-cars-trucks/longueuil-rive-sud/2024-subaru-crosstrek-onyx-awd-toit-ouvrant-jantes/1745172149",
-    "model_id": "subaru-crosstrek",
-    "make": "Subaru",
-    "model": "Crosstrek",
-    "fair_market_value": 23900.0,
-    "discount_cad": 0.0,
-    "discount_pct": 0.0,
-    "est_monthly_tco_qc": 576.57,
-    "monthly_delta_vs_current": 69.43,
-    "reliability_score": 85,
-    "tech_score": 83,
-    "deal_score": 39.0,
-    "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:36.967375"
-  },
-  {
-    "id": "kijiji-1747206906",
+    "id": "kijiji-1745994774",
     "title": "2024 Subaru Crosstrek Touring",
     "year": 2024,
-    "price": 27495.0,
+    "price": 25555.0,
     "km": 62000,
     "location": "Gatineau / Ottawa",
     "source": "Kijiji Direct Ad",
-    "url": "https://www.kijiji.ca/v-cars-trucks/longueuil-rive-sud/2024-subaru-crosstrek-touring/1747206906",
+    "url": "https://www.kijiji.ca/v-cars-trucks/longueuil-rive-sud/2024-subaru-crosstrek-touring/1745994774",
     "model_id": "subaru-crosstrek",
     "make": "Subaru",
     "model": "Crosstrek",
     "fair_market_value": 23900.0,
     "discount_cad": 0.0,
     "discount_pct": 0.0,
-    "est_monthly_tco_qc": 593.74,
-    "monthly_delta_vs_current": 52.26,
+    "est_monthly_tco_qc": 556.57,
+    "monthly_delta_vs_current": 89.43,
     "reliability_score": 85,
     "tech_score": 83,
     "deal_score": 39.0,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:36.967380"
-  },
-  {
-    "id": "kijiji-1747294535",
-    "title": "2022 Subaru Crosstrek Touring AWD / Cruise / Mags Nouvel Arrivag",
-    "year": 2022,
-    "price": 24297.0,
-    "km": 62000,
-    "location": "Gatineau / Ottawa",
-    "source": "Kijiji Direct Ad",
-    "url": "https://www.kijiji.ca/v-cars-trucks/ville-de-montreal/2022-subaru-crosstrek-touring-awd-cruise-mags-nouvel-arrivag/1747294535",
-    "model_id": "subaru-crosstrek",
-    "make": "Subaru",
-    "model": "Crosstrek",
-    "fair_market_value": 23900.0,
-    "discount_cad": 0.0,
-    "discount_pct": 0.0,
-    "est_monthly_tco_qc": 532.46,
-    "monthly_delta_vs_current": 113.54,
-    "reliability_score": 85,
-    "tech_score": 83,
-    "deal_score": 39.0,
-    "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:36.967385"
-  },
-  {
-    "id": "kijiji-1743887479",
-    "title": "2024 Subaru Crosstrek Touring AWD / Apple CarPlay sans fil Tract",
-    "year": 2024,
-    "price": 26295.0,
-    "km": 62000,
-    "location": "Gatineau / Ottawa",
-    "source": "Kijiji Direct Ad",
-    "url": "https://www.kijiji.ca/v-cars-trucks/ville-de-montreal/2024-subaru-crosstrek-touring-awd-apple-carplay-sans-fil-tract/1743887479",
-    "model_id": "subaru-crosstrek",
-    "make": "Subaru",
-    "model": "Crosstrek",
-    "fair_market_value": 23900.0,
-    "discount_cad": 0.0,
-    "discount_pct": 0.0,
-    "est_monthly_tco_qc": 570.75,
-    "monthly_delta_vs_current": 75.25,
-    "reliability_score": 85,
-    "tech_score": 83,
-    "deal_score": 39.0,
-    "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:36.967391"
-  },
-  {
-    "id": "kijiji-1745140924",
-    "title": "2024 Subaru Crosstrek Convenience AWD SIEGES CHAUFFANT BLUETOOTH",
-    "year": 2024,
-    "price": 23999.0,
-    "km": 62000,
-    "location": "Gatineau / Ottawa",
-    "source": "Kijiji Direct Ad",
-    "url": "https://www.kijiji.ca/v-cars-trucks/longueuil-rive-sud/2024-subaru-crosstrek-convenience-awd-sieges-chauffant-bluetooth/1745140924",
-    "model_id": "subaru-crosstrek",
-    "make": "Subaru",
-    "model": "Crosstrek",
-    "fair_market_value": 23900.0,
-    "discount_cad": 0.0,
-    "discount_pct": 0.0,
-    "est_monthly_tco_qc": 526.9,
-    "monthly_delta_vs_current": 119.1,
-    "reliability_score": 85,
-    "tech_score": 83,
-    "deal_score": 39.0,
-    "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:36.967401"
-  },
-  {
-    "id": "kijiji-1743232096",
-    "title": "2024 Subaru Crosstrek Onyx / Toit ouvrant / Apple CarPlay Tracti",
-    "year": 2024,
-    "price": 27735.0,
-    "km": 62000,
-    "location": "Gatineau / Ottawa",
-    "source": "Kijiji Direct Ad",
-    "url": "https://www.kijiji.ca/v-cars-trucks/ville-de-montreal/2024-subaru-crosstrek-onyx-toit-ouvrant-apple-carplay-tracti/1743232096",
-    "model_id": "subaru-crosstrek",
-    "make": "Subaru",
-    "model": "Crosstrek",
-    "fair_market_value": 23900.0,
-    "discount_cad": 0.0,
-    "discount_pct": 0.0,
-    "est_monthly_tco_qc": 598.34,
-    "monthly_delta_vs_current": 47.66,
-    "reliability_score": 85,
-    "tech_score": 83,
-    "deal_score": 39.0,
-    "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:36.967406"
+    "last_verified": "2026-12-25T22:30:06.349617"
   },
   {
     "id": "kijiji-1744902955",
@@ -4712,76 +4505,260 @@
     "tech_score": 83,
     "deal_score": 39.0,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:36.967417"
+    "last_verified": "2026-12-25T22:30:06.349623"
   },
   {
-    "id": "kijiji-1747652365",
-    "title": "2024 Subaru Crosstrek Onyx / Toit ouvrant / Mags 18'' Nouvel Arr",
+    "id": "kijiji-1745217612",
+    "title": "2024 Subaru Crosstrek Touring SIEGES CHAUFFANT BLUETOOTH CAMERA ",
     "year": 2024,
-    "price": 27785.0,
+    "price": 24995.0,
     "km": 62000,
     "location": "Gatineau / Ottawa",
     "source": "Kijiji Direct Ad",
-    "url": "https://www.kijiji.ca/v-cars-trucks/ville-de-montreal/2024-subaru-crosstrek-onyx-toit-ouvrant-mags-18-nouvel-arr/1747652365",
+    "url": "https://www.kijiji.ca/v-cars-trucks/longueuil-rive-sud/2024-subaru-crosstrek-touring-sieges-chauffant-bluetooth-camera/1745217612",
     "model_id": "subaru-crosstrek",
     "make": "Subaru",
     "model": "Crosstrek",
     "fair_market_value": 23900.0,
     "discount_cad": 0.0,
     "discount_pct": 0.0,
-    "est_monthly_tco_qc": 599.3,
-    "monthly_delta_vs_current": 46.7,
+    "est_monthly_tco_qc": 545.83,
+    "monthly_delta_vs_current": 100.17,
     "reliability_score": 85,
     "tech_score": 83,
     "deal_score": 39.0,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:36.967422"
+    "last_verified": "2026-12-25T22:30:06.349628"
   },
   {
-    "id": "kijiji-1744121008",
-    "title": "2022 Honda Civic Sedan Sport | 1 Owner | Heated Seats | Sunroof",
-    "year": 2022,
-    "price": 25723.0,
-    "km": 62000,
-    "location": "Gatineau / Ottawa",
-    "source": "Kijiji Direct Ad",
-    "url": "https://www.kijiji.ca/v-cars-trucks/london/2022-honda-civic-sedan-sport-1-owner-heated-seats-sunroof/1744121008",
-    "model_id": "honda-civic",
-    "make": "Honda",
-    "model": "Civic",
-    "fair_market_value": 22400.0,
-    "discount_cad": 0.0,
-    "discount_pct": 0.0,
-    "est_monthly_tco_qc": 537.65,
-    "monthly_delta_vs_current": 108.35,
-    "reliability_score": 89,
-    "tech_score": 85,
-    "deal_score": 38.7,
-    "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:29.965552"
-  },
-  {
-    "id": "kijiji-1746732261",
-    "title": "2024 Honda CIVIC SDN TOURING Cuir, Nav, Carplay, Wi-Fi, Bluetoot",
+    "id": "kijiji-1743591142",
+    "title": "2024 Subaru Crosstrek Onyx / Toit ouvrant / Apple CarPlay Jantes",
     "year": 2024,
-    "price": 27794.0,
+    "price": 26735.0,
     "km": 62000,
     "location": "Gatineau / Ottawa",
     "source": "Kijiji Direct Ad",
-    "url": "https://www.kijiji.ca/v-cars-trucks/ville-de-montreal/2024-honda-civic-sdn-touring-cuir-nav-carplay-wi-fi-bluetoot/1746732261",
-    "model_id": "honda-civic",
-    "make": "Honda",
-    "model": "Civic",
-    "fair_market_value": 22400.0,
+    "url": "https://www.kijiji.ca/v-cars-trucks/ville-de-montreal/2024-subaru-crosstrek-onyx-toit-ouvrant-apple-carplay-jantes/1743591142",
+    "model_id": "subaru-crosstrek",
+    "make": "Subaru",
+    "model": "Crosstrek",
+    "fair_market_value": 23900.0,
     "discount_cad": 0.0,
     "discount_pct": 0.0,
-    "est_monthly_tco_qc": 577.34,
-    "monthly_delta_vs_current": 68.66,
-    "reliability_score": 89,
-    "tech_score": 85,
-    "deal_score": 38.7,
+    "est_monthly_tco_qc": 579.18,
+    "monthly_delta_vs_current": 66.82,
+    "reliability_score": 85,
+    "tech_score": 83,
+    "deal_score": 39.0,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:29.965568"
+    "last_verified": "2026-12-25T22:30:06.349633"
+  },
+  {
+    "id": "kijiji-1745912287",
+    "title": "2021 Subaru Crosstrek Sport",
+    "year": 2021,
+    "price": 25290.0,
+    "km": 62000,
+    "location": "Gatineau / Ottawa",
+    "source": "Kijiji Direct Ad",
+    "url": "https://www.kijiji.ca/v-cars-trucks/ottawa/2021-subaru-crosstrek-sport/1745912287",
+    "model_id": "subaru-crosstrek",
+    "make": "Subaru",
+    "model": "Crosstrek",
+    "fair_market_value": 23900.0,
+    "discount_cad": 0.0,
+    "discount_pct": 0.0,
+    "est_monthly_tco_qc": 551.49,
+    "monthly_delta_vs_current": 94.51,
+    "reliability_score": 85,
+    "tech_score": 83,
+    "deal_score": 39.0,
+    "status": "AVAILABLE",
+    "last_verified": "2026-12-25T22:30:06.349638"
+  },
+  {
+    "id": "kijiji-1747307583",
+    "title": "2024 Subaru Crosstrek Convenience AWD/HTD SEATS/EYESIGHT/ADAP...",
+    "year": 2024,
+    "price": 25495.0,
+    "km": 62000,
+    "location": "Gatineau / Ottawa",
+    "source": "Kijiji Direct Ad",
+    "url": "https://www.kijiji.ca/v-cars-trucks/belleville/2024-subaru-crosstrek-convenience-awd-htd-seats-eyesight-adap/1747307583",
+    "model_id": "subaru-crosstrek",
+    "make": "Subaru",
+    "model": "Crosstrek",
+    "fair_market_value": 23900.0,
+    "discount_cad": 0.0,
+    "discount_pct": 0.0,
+    "est_monthly_tco_qc": 555.42,
+    "monthly_delta_vs_current": 90.58,
+    "reliability_score": 85,
+    "tech_score": 83,
+    "deal_score": 39.0,
+    "status": "AVAILABLE",
+    "last_verified": "2026-12-25T22:30:06.349644"
+  },
+  {
+    "id": "kijiji-1746695399",
+    "title": "2024 Subaru Crosstrek Touring TOURING/AWD/EYESIGHT/HTD SEATS/...",
+    "year": 2024,
+    "price": 25495.0,
+    "km": 62000,
+    "location": "Gatineau / Ottawa",
+    "source": "Kijiji Direct Ad",
+    "url": "https://www.kijiji.ca/v-cars-trucks/belleville/2024-subaru-crosstrek-touring-touring-awd-eyesight-htd-seats/1746695399",
+    "model_id": "subaru-crosstrek",
+    "make": "Subaru",
+    "model": "Crosstrek",
+    "fair_market_value": 23900.0,
+    "discount_cad": 0.0,
+    "discount_pct": 0.0,
+    "est_monthly_tco_qc": 555.42,
+    "monthly_delta_vs_current": 90.58,
+    "reliability_score": 85,
+    "tech_score": 83,
+    "deal_score": 39.0,
+    "status": "AVAILABLE",
+    "last_verified": "2026-12-25T22:30:06.349649"
+  },
+  {
+    "id": "kijiji-1745172149",
+    "title": "2024 Subaru Crosstrek Onyx AWD TOIT OUVRANT JANTES",
+    "year": 2024,
+    "price": 26599.0,
+    "km": 62000,
+    "location": "Gatineau / Ottawa",
+    "source": "Kijiji Direct Ad",
+    "url": "https://www.kijiji.ca/v-cars-trucks/longueuil-rive-sud/2024-subaru-crosstrek-onyx-awd-toit-ouvrant-jantes/1745172149",
+    "model_id": "subaru-crosstrek",
+    "make": "Subaru",
+    "model": "Crosstrek",
+    "fair_market_value": 23900.0,
+    "discount_cad": 0.0,
+    "discount_pct": 0.0,
+    "est_monthly_tco_qc": 576.57,
+    "monthly_delta_vs_current": 69.43,
+    "reliability_score": 85,
+    "tech_score": 83,
+    "deal_score": 39.0,
+    "status": "AVAILABLE",
+    "last_verified": "2026-12-25T22:30:06.349654"
+  },
+  {
+    "id": "kijiji-1747206906",
+    "title": "2024 Subaru Crosstrek Touring",
+    "year": 2024,
+    "price": 27495.0,
+    "km": 62000,
+    "location": "Gatineau / Ottawa",
+    "source": "Kijiji Direct Ad",
+    "url": "https://www.kijiji.ca/v-cars-trucks/longueuil-rive-sud/2024-subaru-crosstrek-touring/1747206906",
+    "model_id": "subaru-crosstrek",
+    "make": "Subaru",
+    "model": "Crosstrek",
+    "fair_market_value": 23900.0,
+    "discount_cad": 0.0,
+    "discount_pct": 0.0,
+    "est_monthly_tco_qc": 593.74,
+    "monthly_delta_vs_current": 52.26,
+    "reliability_score": 85,
+    "tech_score": 83,
+    "deal_score": 39.0,
+    "status": "AVAILABLE",
+    "last_verified": "2026-12-25T22:30:06.349659"
+  },
+  {
+    "id": "kijiji-1747294535",
+    "title": "2022 Subaru Crosstrek Touring AWD / Cruise / Mags Nouvel Arrivag",
+    "year": 2022,
+    "price": 24297.0,
+    "km": 62000,
+    "location": "Gatineau / Ottawa",
+    "source": "Kijiji Direct Ad",
+    "url": "https://www.kijiji.ca/v-cars-trucks/ville-de-montreal/2022-subaru-crosstrek-touring-awd-cruise-mags-nouvel-arrivag/1747294535",
+    "model_id": "subaru-crosstrek",
+    "make": "Subaru",
+    "model": "Crosstrek",
+    "fair_market_value": 23900.0,
+    "discount_cad": 0.0,
+    "discount_pct": 0.0,
+    "est_monthly_tco_qc": 532.46,
+    "monthly_delta_vs_current": 113.54,
+    "reliability_score": 85,
+    "tech_score": 83,
+    "deal_score": 39.0,
+    "status": "AVAILABLE",
+    "last_verified": "2026-12-25T22:30:06.349664"
+  },
+  {
+    "id": "kijiji-1743887479",
+    "title": "2024 Subaru Crosstrek Touring AWD / Apple CarPlay sans fil Tract",
+    "year": 2024,
+    "price": 26295.0,
+    "km": 62000,
+    "location": "Gatineau / Ottawa",
+    "source": "Kijiji Direct Ad",
+    "url": "https://www.kijiji.ca/v-cars-trucks/ville-de-montreal/2024-subaru-crosstrek-touring-awd-apple-carplay-sans-fil-tract/1743887479",
+    "model_id": "subaru-crosstrek",
+    "make": "Subaru",
+    "model": "Crosstrek",
+    "fair_market_value": 23900.0,
+    "discount_cad": 0.0,
+    "discount_pct": 0.0,
+    "est_monthly_tco_qc": 570.75,
+    "monthly_delta_vs_current": 75.25,
+    "reliability_score": 85,
+    "tech_score": 83,
+    "deal_score": 39.0,
+    "status": "AVAILABLE",
+    "last_verified": "2026-12-25T22:30:06.349669"
+  },
+  {
+    "id": "kijiji-1745140924",
+    "title": "2024 Subaru Crosstrek Convenience AWD SIEGES CHAUFFANT BLUETOOTH",
+    "year": 2024,
+    "price": 23999.0,
+    "km": 62000,
+    "location": "Gatineau / Ottawa",
+    "source": "Kijiji Direct Ad",
+    "url": "https://www.kijiji.ca/v-cars-trucks/longueuil-rive-sud/2024-subaru-crosstrek-convenience-awd-sieges-chauffant-bluetooth/1745140924",
+    "model_id": "subaru-crosstrek",
+    "make": "Subaru",
+    "model": "Crosstrek",
+    "fair_market_value": 23900.0,
+    "discount_cad": 0.0,
+    "discount_pct": 0.0,
+    "est_monthly_tco_qc": 526.9,
+    "monthly_delta_vs_current": 119.1,
+    "reliability_score": 85,
+    "tech_score": 83,
+    "deal_score": 39.0,
+    "status": "AVAILABLE",
+    "last_verified": "2026-12-25T22:30:06.349680"
+  },
+  {
+    "id": "kijiji-1743232096",
+    "title": "2024 Subaru Crosstrek Onyx / Toit ouvrant / Apple CarPlay Tracti",
+    "year": 2024,
+    "price": 27735.0,
+    "km": 62000,
+    "location": "Gatineau / Ottawa",
+    "source": "Kijiji Direct Ad",
+    "url": "https://www.kijiji.ca/v-cars-trucks/ville-de-montreal/2024-subaru-crosstrek-onyx-toit-ouvrant-apple-carplay-tracti/1743232096",
+    "model_id": "subaru-crosstrek",
+    "make": "Subaru",
+    "model": "Crosstrek",
+    "fair_market_value": 23900.0,
+    "discount_cad": 0.0,
+    "discount_pct": 0.0,
+    "est_monthly_tco_qc": 598.34,
+    "monthly_delta_vs_current": 47.66,
+    "reliability_score": 85,
+    "tech_score": 83,
+    "deal_score": 39.0,
+    "status": "AVAILABLE",
+    "last_verified": "2026-12-25T22:30:06.349685"
   },
   {
     "id": "kijiji-1747042243",
@@ -4804,7 +4781,99 @@
     "tech_score": 85,
     "deal_score": 38.7,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:29.965578"
+    "last_verified": "2026-12-25T22:29:57.369815"
+  },
+  {
+    "id": "kijiji-1746606992",
+    "title": "2023 Honda Civic Sedan Touring | ONE OWNER | ACCIDENT FREE",
+    "year": 2023,
+    "price": 27678.0,
+    "km": 62000,
+    "location": "Gatineau / Ottawa",
+    "source": "Kijiji Direct Ad",
+    "url": "https://www.kijiji.ca/v-cars-trucks/kitchener-waterloo/2023-honda-civic-sedan-touring-one-owner-accident-free/1746606992",
+    "model_id": "honda-civic",
+    "make": "Honda",
+    "model": "Civic",
+    "fair_market_value": 22400.0,
+    "discount_cad": 0.0,
+    "discount_pct": 0.0,
+    "est_monthly_tco_qc": 575.11,
+    "monthly_delta_vs_current": 70.89,
+    "reliability_score": 89,
+    "tech_score": 85,
+    "deal_score": 38.7,
+    "status": "AVAILABLE",
+    "last_verified": "2026-12-25T22:29:57.369831"
+  },
+  {
+    "id": "kijiji-1746732261",
+    "title": "2024 Honda CIVIC SDN TOURING Cuir, Nav, Carplay, Wi-Fi, Bluetoot",
+    "year": 2024,
+    "price": 27794.0,
+    "km": 62000,
+    "location": "Gatineau / Ottawa",
+    "source": "Kijiji Direct Ad",
+    "url": "https://www.kijiji.ca/v-cars-trucks/ville-de-montreal/2024-honda-civic-sdn-touring-cuir-nav-carplay-wi-fi-bluetoot/1746732261",
+    "model_id": "honda-civic",
+    "make": "Honda",
+    "model": "Civic",
+    "fair_market_value": 22400.0,
+    "discount_cad": 0.0,
+    "discount_pct": 0.0,
+    "est_monthly_tco_qc": 577.34,
+    "monthly_delta_vs_current": 68.66,
+    "reliability_score": 89,
+    "tech_score": 85,
+    "deal_score": 38.7,
+    "status": "AVAILABLE",
+    "last_verified": "2026-12-25T22:29:57.369839"
+  },
+  {
+    "id": "kijiji-1746665466",
+    "title": "2022 Honda Civic Sport",
+    "year": 2022,
+    "price": 23590.0,
+    "km": 62000,
+    "location": "Gatineau / Ottawa",
+    "source": "Kijiji Direct Ad",
+    "url": "https://www.kijiji.ca/v-cars-trucks/ottawa/2022-honda-civic-sport/1746665466",
+    "model_id": "honda-civic",
+    "make": "Honda",
+    "model": "Civic",
+    "fair_market_value": 22400.0,
+    "discount_cad": 0.0,
+    "discount_pct": 0.0,
+    "est_monthly_tco_qc": 497.95,
+    "monthly_delta_vs_current": 148.05,
+    "reliability_score": 89,
+    "tech_score": 85,
+    "deal_score": 38.7,
+    "status": "AVAILABLE",
+    "last_verified": "2026-12-25T22:29:57.369852"
+  },
+  {
+    "id": "kijiji-1747895254",
+    "title": "2022 Honda Civic Sport",
+    "year": 2022,
+    "price": 24590.0,
+    "km": 62000,
+    "location": "Gatineau / Ottawa",
+    "source": "Kijiji Direct Ad",
+    "url": "https://www.kijiji.ca/v-cars-trucks/ottawa/2022-honda-civic-sport/1747895254",
+    "model_id": "honda-civic",
+    "make": "Honda",
+    "model": "Civic",
+    "fair_market_value": 22400.0,
+    "discount_cad": 0.0,
+    "discount_pct": 0.0,
+    "est_monthly_tco_qc": 515.94,
+    "monthly_delta_vs_current": 130.06,
+    "reliability_score": 89,
+    "tech_score": 85,
+    "deal_score": 38.7,
+    "status": "AVAILABLE",
+    "last_verified": "2026-12-25T22:29:57.369857"
   },
   {
     "id": "kijiji-1747871148",
@@ -4827,7 +4896,7 @@
     "tech_score": 85,
     "deal_score": 38.7,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:29.965596"
+    "last_verified": "2026-12-25T22:29:57.369867"
   },
   {
     "id": "kijiji-1747871150",
@@ -4850,7 +4919,7 @@
     "tech_score": 85,
     "deal_score": 38.7,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:29.965602"
+    "last_verified": "2026-12-25T22:29:57.369876"
   },
   {
     "id": "kijiji-1747834404",
@@ -4873,7 +4942,7 @@
     "tech_score": 85,
     "deal_score": 38.7,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:29.965619"
+    "last_verified": "2026-12-25T22:29:57.369893"
   },
   {
     "id": "kijiji-1746533672",
@@ -4896,7 +4965,7 @@
     "tech_score": 85,
     "deal_score": 38.7,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:29.965630"
+    "last_verified": "2026-12-25T22:29:57.369904"
   },
   {
     "id": "kijiji-1747798360",
@@ -4919,7 +4988,7 @@
     "tech_score": 85,
     "deal_score": 38.7,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:29.965635"
+    "last_verified": "2026-12-25T22:29:57.369909"
   },
   {
     "id": "kijiji-1747798306",
@@ -4942,7 +5011,7 @@
     "tech_score": 85,
     "deal_score": 38.7,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:29.965645"
+    "last_verified": "2026-12-25T22:29:57.369914"
   },
   {
     "id": "kijiji-1745116259",
@@ -4965,7 +5034,7 @@
     "tech_score": 85,
     "deal_score": 38.7,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:29.965649"
+    "last_verified": "2026-12-25T22:29:57.369924"
   },
   {
     "id": "kijiji-1745124620",
@@ -4988,7 +5057,7 @@
     "tech_score": 85,
     "deal_score": 38.7,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:29.965659"
+    "last_verified": "2026-12-25T22:29:57.369936"
   },
   {
     "id": "kijiji-1747722628",
@@ -5011,7 +5080,7 @@
     "tech_score": 85,
     "deal_score": 38.7,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:29.965664"
+    "last_verified": "2026-12-25T22:29:57.369941"
   },
   {
     "id": "kijiji-1746404991",
@@ -5034,7 +5103,7 @@
     "tech_score": 85,
     "deal_score": 38.7,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:29.965681"
+    "last_verified": "2026-12-25T22:29:57.369957"
   },
   {
     "id": "kijiji-1747649502",
@@ -5057,7 +5126,7 @@
     "tech_score": 85,
     "deal_score": 38.7,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:29.965700"
+    "last_verified": "2026-12-25T22:29:57.369977"
   },
   {
     "id": "kijiji-1746490198",
@@ -5080,7 +5149,7 @@
     "tech_score": 85,
     "deal_score": 38.7,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:29.965706"
+    "last_verified": "2026-12-25T22:29:57.369982"
   },
   {
     "id": "kijiji-1747568519",
@@ -5103,7 +5172,7 @@
     "tech_score": 85,
     "deal_score": 38.7,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:29.965715"
+    "last_verified": "2026-12-25T22:29:57.369992"
   },
   {
     "id": "kijiji-1746228614",
@@ -5126,7 +5195,7 @@
     "tech_score": 85,
     "deal_score": 38.7,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:29.965725"
+    "last_verified": "2026-12-25T22:29:57.370002"
   },
   {
     "id": "kijiji-1746781444",
@@ -5149,7 +5218,7 @@
     "tech_score": 85,
     "deal_score": 38.7,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:29.965740"
+    "last_verified": "2026-12-25T22:29:57.370016"
   },
   {
     "id": "kijiji-1744994004",
@@ -5172,30 +5241,7 @@
     "tech_score": 85,
     "deal_score": 38.7,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:29.965755"
-  },
-  {
-    "id": "kijiji-1747445912",
-    "title": "2023 Honda Civic Sport",
-    "year": 2023,
-    "price": 24290.0,
-    "km": 62000,
-    "location": "Gatineau / Ottawa",
-    "source": "Kijiji Direct Ad",
-    "url": "https://www.kijiji.ca/v-cars-trucks/ottawa/2023-honda-civic-sport/1747445912",
-    "model_id": "honda-civic",
-    "make": "Honda",
-    "model": "Civic",
-    "fair_market_value": 22400.0,
-    "discount_cad": 0.0,
-    "discount_pct": 0.0,
-    "est_monthly_tco_qc": 510.19,
-    "monthly_delta_vs_current": 135.81,
-    "reliability_score": 89,
-    "tech_score": 85,
-    "deal_score": 38.7,
-    "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:29.965764"
+    "last_verified": "2026-12-25T22:29:57.370030"
   },
   {
     "id": "1741207675",
@@ -5218,7 +5264,7 @@
     "tech_score": 85,
     "deal_score": 38.7,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:29.965774"
+    "last_verified": "2026-12-25T22:29:57.370041"
   },
   {
     "id": "kijiji-1745986370",
@@ -5241,7 +5287,7 @@
     "tech_score": 89,
     "deal_score": 38.1,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:27.314660"
+    "last_verified": "2026-12-25T22:29:54.132568"
   },
   {
     "id": "kijiji-1747277990",
@@ -5264,7 +5310,7 @@
     "tech_score": 89,
     "deal_score": 38.1,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:27.314677"
+    "last_verified": "2026-12-25T22:29:54.132583"
   },
   {
     "id": "kijiji-1746535232",
@@ -5287,30 +5333,7 @@
     "tech_score": 89,
     "deal_score": 38.1,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:27.314685"
-  },
-  {
-    "id": "kijiji-1747348017",
-    "title": "2023 Hyundai Kona \u00e9lectrique Ultimate",
-    "year": 2023,
-    "price": 26900.0,
-    "km": 62000,
-    "location": "Gatineau / Ottawa",
-    "source": "Kijiji Direct Ad",
-    "url": "https://www.kijiji.ca/v-cars-trucks/laval-rive-nord/2023-hyundai-kona-electrique-ultimate/1747348017",
-    "model_id": "hyundai-kona-ev",
-    "make": "Hyundai",
-    "model": "Kona",
-    "fair_market_value": 24900.0,
-    "discount_cad": 0.0,
-    "discount_pct": 0.0,
-    "est_monthly_tco_qc": 466.43,
-    "monthly_delta_vs_current": 179.57,
-    "reliability_score": 82,
-    "tech_score": 90,
-    "deal_score": 38.1,
-    "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:40.769818"
+    "last_verified": "2026-12-25T22:29:54.132591"
   },
   {
     "id": "kijiji-1746695413",
@@ -5333,7 +5356,30 @@
     "tech_score": 90,
     "deal_score": 38.1,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:40.769834"
+    "last_verified": "2026-12-25T22:30:08.706636"
+  },
+  {
+    "id": "kijiji-1747348017",
+    "title": "2023 Hyundai Kona \u00e9lectrique Ultimate",
+    "year": 2023,
+    "price": 26900.0,
+    "km": 62000,
+    "location": "Gatineau / Ottawa",
+    "source": "Kijiji Direct Ad",
+    "url": "https://www.kijiji.ca/v-cars-trucks/laval-rive-nord/2023-hyundai-kona-electrique-ultimate/1747348017",
+    "model_id": "hyundai-kona-ev",
+    "make": "Hyundai",
+    "model": "Kona",
+    "fair_market_value": 24900.0,
+    "discount_cad": 0.0,
+    "discount_pct": 0.0,
+    "est_monthly_tco_qc": 466.43,
+    "monthly_delta_vs_current": 179.57,
+    "reliability_score": 82,
+    "tech_score": 90,
+    "deal_score": 38.1,
+    "status": "AVAILABLE",
+    "last_verified": "2026-12-25T22:30:08.706663"
   },
   {
     "id": "kijiji-1747486916",
@@ -5356,6 +5402,6 @@
     "tech_score": 90,
     "deal_score": 38.1,
     "status": "AVAILABLE",
-    "last_verified": "2026-12-25T13:06:40.769841"
+    "last_verified": "2026-12-25T22:30:08.706676"
   }
 ]
